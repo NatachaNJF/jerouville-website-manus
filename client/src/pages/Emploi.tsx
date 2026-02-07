@@ -4,14 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Briefcase, Users, Heart } from "lucide-react";
 
 export default function Emploi() {
-  // Redirection vers Odoo après 2 secondes (laisse le temps de voir la page)
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      // Remplacez cette URL par votre URL Odoo réelle
-      window.location.href = "https://odoo.jerouville.be/jobs";
-    }, 2000);
-    return () => clearTimeout(timer);
-  }, []);
+  // Pas de redirection automatique - l'utilisateur clique sur le bouton
 
   return (
     <div className="min-h-screen">
@@ -66,13 +59,14 @@ export default function Emploi() {
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed">
                 Vous serez redirigé vers notre portail de recrutement. Si la redirection ne fonctionne pas, cliquez sur le bouton ci-dessous.
               </p>
-              <Button 
-                size="lg" 
-                className="rounded-xl"
-                onClick={() => window.location.href = "https://odoo.jerouville.be/jobs"}
-              >
-                Voir les offres d'emploi
-              </Button>
+              <a href="https://odoo.jerouville.be/jobs" target="_blank" rel="noopener noreferrer">
+                <Button 
+                  size="lg" 
+                  className="rounded-xl"
+                >
+                  Voir les offres d'emploi
+                </Button>
+              </a>
             </CardContent>
           </Card>
         </div>

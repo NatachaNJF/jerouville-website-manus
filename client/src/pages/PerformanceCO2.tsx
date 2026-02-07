@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, Leaf, TrendingDown, Target, Zap, Users } from "lucide-react";
+import { ArrowRight, Leaf, TrendingDown, TrendingUp, Target, Zap, Users } from "lucide-react";
 
 export default function PerformanceCO2() {
   return (
@@ -33,8 +33,8 @@ export default function PerformanceCO2() {
                 description: "Mise en place de mesures concrètes pour réduire nos émissions de CO2 dans nos opérations",
               },
               {
-                icon: TrendingDown,
-                title: "Suivi et amélioration",
+                icon: TrendingUp,
+                title: "suivi et amélioration",
                 description: "Suivi régulier de nos performances environnementales et amélioration continue",
               },
               {

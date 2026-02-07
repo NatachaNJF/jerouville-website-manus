@@ -51,15 +51,17 @@ export default function Home() {
         {/* Hero Content */}
         <div className="container relative z-10">
           <div className="max-w-2xl animate-in fade-in slide-in-from-bottom-4 duration-700">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-6">
-              <Leaf size={16} />
-              <span>Engagement environnemental</span>
-            </div>
+            <Link href="/performance-co2">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-6 cursor-pointer hover:bg-primary/20 transition-colors">
+                <Leaf size={16} />
+                <span>Engagement environnemental</span>
+              </div>
+            </Link>
             <h1 className="font-heading text-5xl md:text-6xl lg:text-7xl font-semibold text-foreground mb-6 leading-tight">
               Bâtir les infrastructures de demain
             </h1>
             <p className="text-lg md:text-xl text-foreground/70 mb-8 leading-relaxed">
-              Depuis plusieurs décennies, Jérouville SA réalise des travaux publics et privés de qualité au cœur de la province du Luxembourg. Notre expertise couvre l'ensemble des infrastructures essentielles.
+              Depuis plusieurs décennies, Jérouville SA réalise des travaux publics et privés de qualité. Situés au centre de la province du Luxembourg, nous travaillons dans toute la Wallonie. Notre expertise couvre l'ensemble des infrastructures essentielles.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/services">
@@ -86,7 +88,7 @@ export default function Home() {
               Notre expertise au service de vos projets
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Nous intervenons sur l'ensemble des travaux d'infrastructure avec des équipes qualifiées et un matériel de pointe.
+              Nous intervenons sur l'ensemble des travaux d'infrastructure en Wallonie avec des équipes qualifiées et un matériel de pointe.
             </p>
           </div>
 

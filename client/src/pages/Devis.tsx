@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useState } from "react";
+import { AlertCircle } from "lucide-react";
 
 export default function Devis() {
   const [formData, setFormData] = useState({
@@ -10,6 +11,7 @@ export default function Devis() {
     email: "",
     phone: "",
     company: "",
+    type: "particulier",
     service: "",
     description: "",
   });
@@ -34,13 +36,20 @@ export default function Devis() {
             Demander un devis
           </h1>
           <p className="text-xl text-muted-foreground max-w-3xl">
-            Remplissez ce formulaire pour nous décrire votre projet. Notre équipe vous répondra dans les meilleurs délais.
+            Remplissez ce formulaire pour nous décrire votre projet de terrassement ou d'aménagement. Notre équipe vous répondra dans les meilleurs délais.
           </p>
         </div>
       </section>
 
       <section className="py-24 md:py-32">
         <div className="container max-w-2xl">
+          <div className="mb-8 p-4 rounded-xl bg-primary/10 border border-primary/20 flex gap-3">
+            <AlertCircle size={20} className="text-primary flex-shrink-0 mt-0.5" />
+            <p className="text-sm text-foreground">
+              Ce formulaire est destiné aux demandes de devis pour <strong>terrassement et aménagement</strong> (particuliers et B2B). Pour les travaux d'infrastructure publique, veuillez nous contacter directement.
+            </p>
+          </div>
+
           <Card className="rounded-3xl">
             <CardHeader className="p-8 md:p-12">
               <CardTitle className="font-heading text-3xl">Formulaire de devis</CardTitle>
@@ -48,6 +57,20 @@ export default function Devis() {
             </CardHeader>
             <CardContent className="p-8 md:p-12 pt-0">
               <form onSubmit={handleSubmit} className="space-y-6">
+                <div>
+                  <label className="block text-sm font-medium mb-2">Type de client *</label>
+                  <select
+                    name="type"
+                    value={formData.type}
+                    onChange={handleChange}
+                    required
+                    className="w-full px-4 py-2 rounded-xl border border-border bg-background text-foreground"
+                  >
+                    <option value="particulier">Particulier</option>
+                    <option value="b2b">Entreprise (B2B)</option>
+                  </select>
+                </div>
+
                 <div className="grid md:grid-cols-2 gap-6">
                   <div>
                     <label className="block text-sm font-medium mb-2">Nom *</label>
@@ -89,7 +112,7 @@ export default function Devis() {
                     />
                   </div>
                   <div>
-                    <label className="block text-sm font-medium mb-2">Entreprise</label>
+                    <label className="block text-sm font-medium mb-2">Entreprise (si B2B)</label>
                     <Input
                       type="text"
                       name="company"
@@ -102,7 +125,7 @@ export default function Devis() {
                 </div>
 
                 <div>
-                  <label className="block text-sm font-medium mb-2">Type de service *</label>
+                  <label className="block text-sm font-medium mb-2">Type de travaux *</label>
                   <select
                     name="service"
                     value={formData.service}
@@ -110,12 +133,10 @@ export default function Devis() {
                     required
                     className="w-full px-4 py-2 rounded-xl border border-border bg-background text-foreground"
                   >
-                    <option value="">Sélectionnez un service</option>
-                    <option value="egouts">Égouts et collecteurs</option>
-                    <option value="eau">Canalisations et distributions d'eau</option>
-                    <option value="voiries">Construction et entretien voiries</option>
-                    <option value="cables">Câbles électriques et téléphoniques</option>
-                    <option value="voies-ferrees">Voies ferrées</option>
+                    <option value="">Sélectionnez un type de travaux</option>
+                    <option value="terrassement">Terrassement</option>
+                    <option value="amenagement">Aménagement extérieur</option>
+                    <option value="drainage">Drainage et évacuation</option>
                     <option value="autre">Autre</option>
                   </select>
                 </div>
@@ -128,7 +149,7 @@ export default function Devis() {
                     onChange={handleChange}
                     required
                     className="rounded-xl min-h-32"
-                    placeholder="Décrivez votre projet en détail..."
+                    placeholder="Décrivez votre projet en détail (localisation, surface, type de travaux, délais, etc.)"
                   />
                 </div>
 

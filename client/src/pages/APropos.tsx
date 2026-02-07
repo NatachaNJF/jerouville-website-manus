@@ -23,10 +23,10 @@ export default function APropos() {
                 Notre histoire
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                Depuis plusieurs décennies, Jérouville SA réalise des travaux publics et privés de qualité au cœur de la province du Luxembourg. Notre expertise couvre l'ensemble des infrastructures essentielles : égouts, canalisations, voiries, câbles et voies ferrées.
+                Depuis plusieurs décennies, Jérouville SA réalise des travaux publics et privés de qualité. Situés au centre de la province du Luxembourg, nous travaillons dans toute la Wallonie. Notre expertise couvre l'ensemble des infrastructures essentielles : égouts, canalisations, voiries, câbles et voies ferrées.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Basée à Libramont-Chevigny, notre entreprise travaille sur l'ensemble du territoire wallon, en mettant l'accent sur la qualité, la sécurité et le respect de l'environnement.
+                Notre engagement envers la qualité, la sécurité et le respect de l'environnement guide toutes nos actions.
               </p>
             </div>
             <div className="bg-muted rounded-3xl p-12">
@@ -41,7 +41,7 @@ export default function APropos() {
                 <div className="flex items-start gap-4">
                   <Award size={32} className="text-primary flex-shrink-0 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-lg mb-2">Certifications</h3>
+                    <h3 className="font-semibold text-lg mb-2">certifications</h3>
                     <p className="text-muted-foreground">ISO 9001 et VCA pour garantir la qualité et la sécurité</p>
                   </div>
                 </div>
