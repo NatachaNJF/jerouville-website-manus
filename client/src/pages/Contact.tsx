@@ -4,18 +4,18 @@ import { MapPin, Phone, Mail, Clock } from "lucide-react";
 export default function Contact() {
   return (
     <div className="min-h-screen">
-      <section className="py-20 md:py-32 bg-accent/30">
+      <section className="py-12 md:py-16 bg-accent/30">
         <div className="container">
-          <h1 className="font-heading text-5xl md:text-6xl font-semibold text-foreground mb-6">
+          <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
             Nous contacter
           </h1>
-          <p className="text-xl text-muted-foreground max-w-3xl">
+          <p className="text-base md:text-lg text-muted-foreground max-w-3xl">
             Vous avez une question ou un projet ? Notre équipe est à votre écoute.
           </p>
         </div>
       </section>
 
-      <section className="py-24 md:py-32">
+      <section className="py-16 md:py-20">
         <div className="container">
           <div className="grid md:grid-cols-2 gap-12">
             {/* Contact Info */}

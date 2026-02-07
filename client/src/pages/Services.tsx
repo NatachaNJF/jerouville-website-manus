@@ -57,13 +57,13 @@ export default function Services() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="py-20 md:py-32 bg-accent/30">
+      <section className="py-12 md:py-16 bg-accent/30">
         <div className="container">
           <div className="max-w-3xl">
-            <h1 className="font-heading text-5xl md:text-6xl font-semibold text-foreground mb-6">
+            <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
               Nos services
             </h1>
-            <p className="text-xl text-muted-foreground leading-relaxed">
+            <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
               Une expertise complète dans tous les domaines des travaux d'infrastructure publics et privés.
             </p>
           </div>
@@ -71,9 +71,9 @@ export default function Services() {
       </section>
 
       {/* Services Details */}
-      <section className="py-24 md:py-32">
+      <section className="py-16 md:py-20">
         <div className="container">
-          <div className="space-y-24">
+          <div className="space-y-16">
             {services.map((service, index) => (
               <div
                 key={index}

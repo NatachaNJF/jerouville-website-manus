@@ -4,20 +4,20 @@ import { CheckCircle, Award, Users } from "lucide-react";
 export default function APropos() {
   return (
     <div className="min-h-screen">
-      <section className="py-20 md:py-32 bg-accent/30">
+      <section className="py-12 md:py-16 bg-accent/30">
         <div className="container">
-          <h1 className="font-heading text-5xl md:text-6xl font-semibold text-foreground mb-6">
+          <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
             À propos de nous
           </h1>
-          <p className="text-xl text-muted-foreground max-w-3xl">
+          <p className="text-base md:text-lg text-muted-foreground max-w-3xl">
             Jérouville SA, une entreprise de construction wallonne engagée dans l'excellence et la qualité depuis plusieurs décennies.
           </p>
         </div>
       </section>
 
-      <section className="py-24 md:py-32">
+      <section className="py-16 md:py-20">
         <div className="container">
-          <div className="grid md:grid-cols-2 gap-12 items-center mb-24">
+          <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
             <div>
               <h2 className="font-heading text-4xl font-semibold text-foreground mb-6">
                 Notre histoire
@@ -57,8 +57,8 @@ export default function APropos() {
           </div>
 
           {/* Certifications */}
-          <div className="mb-24">
-            <h2 className="font-heading text-4xl font-semibold text-foreground mb-12">
+          <div className="mb-16">
+            <h2 className="font-heading text-3xl font-semibold text-foreground mb-8">
               Nos certifications
             </h2>
             <div className="grid md:grid-cols-2 gap-8">

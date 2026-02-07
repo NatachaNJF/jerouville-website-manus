@@ -30,18 +30,18 @@ export default function Devis() {
 
   return (
     <div className="min-h-screen">
-      <section className="py-20 md:py-32 bg-accent/30">
+      <section className="py-12 md:py-16 bg-accent/30">
         <div className="container">
-          <h1 className="font-heading text-5xl md:text-6xl font-semibold text-foreground mb-6">
+          <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
             Demander un devis
           </h1>
-          <p className="text-xl text-muted-foreground max-w-3xl">
+          <p className="text-base md:text-lg text-muted-foreground max-w-3xl">
             Remplissez ce formulaire pour nous décrire votre projet de terrassement ou d'aménagement. Notre équipe vous répondra dans les meilleurs délais.
           </p>
         </div>
       </section>
 
-      <section className="py-24 md:py-32">
+      <section className="py-16 md:py-20">
         <div className="container max-w-2xl">
           <div className="mb-8 p-4 rounded-xl bg-primary/10 border border-primary/20 flex gap-3">
             <AlertCircle size={20} className="text-primary flex-shrink-0 mt-0.5" />
