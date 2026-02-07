@@ -39,13 +39,13 @@ export default function Header() {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-2">
+          <nav className="hidden md:flex items-center gap-1">
             {navItems.map((item) => {
               const isActive = location === item.href;
               return (
                 <Link key={item.href} href={item.href}>
                   <a
-                    className={`px-4 py-2 rounded-xl text-sm font-medium transition-all duration-300 ${
+                    className={`px-3 py-2 rounded-lg text-xs md:text-sm font-medium transition-all duration-300 whitespace-nowrap ${
                       isActive
                         ? "bg-accent text-accent-foreground"
                         : "text-foreground/70 hover:text-foreground hover:bg-muted"
@@ -59,15 +59,15 @@ export default function Header() {
           </nav>
 
           {/* Contact Button Desktop */}
-          <div className="hidden lg:block">
+          <div className="hidden md:block">
             <Link href="/contact">
-              <Button className="rounded-xl">Nous contacter</Button>
+              <Button className="rounded-lg text-sm">Nous contacter</Button>
             </Link>
           </div>
 
           {/* Mobile Menu Button */}
           <button
-            className="lg:hidden p-2 rounded-xl hover:bg-muted transition-colors"
+            className="md:hidden p-2 rounded-lg hover:bg-muted transition-colors"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Menu"
           >
@@ -77,13 +77,13 @@ export default function Header() {
 
         {/* Mobile Navigation */}
         {mobileMenuOpen && (
-          <nav className="lg:hidden py-6 space-y-2 border-t border-border animate-in fade-in slide-in-from-top-2 duration-300">
+          <nav className="md:hidden py-4 space-y-1 border-t border-border animate-in fade-in slide-in-from-top-2 duration-300">
             {navItems.map((item) => {
               const isActive = location === item.href;
               return (
                 <Link key={item.href} href={item.href}>
                   <a
-                    className={`block px-4 py-3 rounded-xl text-sm font-medium transition-all ${
+                    className={`block px-4 py-2 rounded-lg text-sm font-medium transition-all ${
                       isActive
                         ? "bg-accent text-accent-foreground"
                         : "text-foreground/70 hover:text-foreground hover:bg-muted"
@@ -95,9 +95,9 @@ export default function Header() {
                 </Link>
               );
             })}
-            <div className="pt-4">
+            <div className="pt-2">
               <Link href="/contact">
-                <Button className="w-full rounded-xl" onClick={() => setMobileMenuOpen(false)}>
+                <Button className="w-full rounded-lg" onClick={() => setMobileMenuOpen(false)}>
                   Nous contacter
                 </Button>
               </Link>

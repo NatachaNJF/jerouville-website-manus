@@ -6,17 +6,17 @@ import { ArrowRight, Leaf, TrendingDown, TrendingUp, Target, Zap, Users } from "
 export default function PerformanceCO2() {
   return (
     <div className="min-h-screen">
-      <section className="py-16 md:py-20 bg-accent/30">
+      <section className="py-12 md:py-16 bg-accent/30">
         <div className="container">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary text-primary-foreground text-sm font-medium mb-4">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary text-primary-foreground text-sm font-medium mb-3">
               <Leaf size={16} />
               <span>Engagement environnemental</span>
             </div>
-            <h1 className="font-heading text-4xl md:text-5xl font-semibold text-foreground mb-4">
+            <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
               Notre échelle de performance CO2
             </h1>
-            <p className="text-lg text-muted-foreground leading-relaxed">
+            <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
               Jérouville SA s'engage dans une démarche de réduction de son empreinte carbone et obtient son échelle de performance CO2.
             </p>
           </div>
