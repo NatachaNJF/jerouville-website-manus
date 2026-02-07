@@ -62,15 +62,15 @@ export default function Home() {
               Depuis plusieurs décennies, Jérouville SA réalise des travaux publics et privés de qualité au cœur de la province du Luxembourg. Notre expertise couvre l'ensemble des infrastructures essentielles.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-              <Link href="/devis">
+              <Link href="/services">
                 <Button size="lg" className="rounded-xl group">
-                  Demander un devis
+                  Découvrir nos services
                   <ArrowRight size={18} className="ml-2 transition-transform group-hover:translate-x-1" />
                 </Button>
               </Link>
-              <Link href="/services">
+              <Link href="/contact">
                 <Button size="lg" variant="outline" className="rounded-xl">
-                  Découvrir nos services
+                  Nous contacter
                 </Button>
               </Link>
             </div>
@@ -163,21 +163,14 @@ export default function Home() {
                 Un projet en tête ?
               </h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed">
-                Notre équipe est à votre disposition pour étudier vos besoins et vous proposer une solution adaptée. Contactez-nous pour un devis gratuit.
+                Notre équipe est à votre disposition pour étudier vos besoins et vous proposer une solution adaptée. Contactez-nous pour discuter de votre projet.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Link href="/devis">
-                  <Button size="lg" className="rounded-xl group">
-                    Demander un devis
-                    <ArrowRight size={18} className="ml-2 transition-transform group-hover:translate-x-1" />
-                  </Button>
-                </Link>
-                <Link href="/contact">
-                  <Button size="lg" variant="outline" className="rounded-xl">
-                    Nous contacter
-                  </Button>
-                </Link>
-              </div>
+              <Link href="/contact">
+                <Button size="lg" className="rounded-xl group">
+                  Nous contacter
+                  <ArrowRight size={18} className="ml-2 transition-transform group-hover:translate-x-1" />
+                </Button>
+              </Link>
             </CardContent>
           </Card>
         </div>

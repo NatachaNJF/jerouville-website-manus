@@ -1,7 +1,7 @@
 /*
 Design: Minimalisme Organique Scandinave
 - Navigation claire avec espacement généreux
-- Typographie Fraunces pour le logo
+- Logo Jérouville intégré
 - Transitions fluides au hover
 */
 
@@ -17,9 +17,9 @@ export default function Header() {
   const navItems = [
     { href: "/", label: "Accueil" },
     { href: "/services", label: "Services" },
-    { href: "/realisations", label: "Réalisations" },
+    { href: "/a-propos", label: "À propos" },
     { href: "/performance-co2", label: "Performance CO2" },
-    { href: "/devis", label: "Devis" },
+    { href: "/emploi", label: "Emploi" },
     { href: "/contact", label: "Contact" },
   ];
 
@@ -30,13 +30,11 @@ export default function Header() {
           {/* Logo */}
           <Link href="/">
             <a className="flex items-center gap-3 group">
-              <div className="w-12 h-12 rounded-2xl bg-primary flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
-                <span className="text-primary-foreground font-heading font-semibold text-xl">J</span>
-              </div>
-              <div className="hidden sm:block">
-                <div className="font-heading font-semibold text-xl text-foreground">Jérouville</div>
-                <div className="text-xs text-muted-foreground uppercase tracking-wide">Construction</div>
-              </div>
+              <img 
+                src="/logo.jpg" 
+                alt="Jérouville SA" 
+                className="h-16 w-auto transition-transform duration-300 group-hover:scale-105"
+              />
             </a>
           </Link>
 
@@ -60,10 +58,10 @@ export default function Header() {
             })}
           </nav>
 
-          {/* CTA Button Desktop */}
+          {/* Contact Button Desktop */}
           <div className="hidden lg:block">
-            <Link href="/devis">
-              <Button className="rounded-xl">Demander un devis</Button>
+            <Link href="/contact">
+              <Button className="rounded-xl">Nous contacter</Button>
             </Link>
           </div>
 
@@ -98,9 +96,9 @@ export default function Header() {
               );
             })}
             <div className="pt-4">
-              <Link href="/devis">
+              <Link href="/contact">
                 <Button className="w-full rounded-xl" onClick={() => setMobileMenuOpen(false)}>
-                  Demander un devis
+                  Nous contacter
                 </Button>
               </Link>
             </div>

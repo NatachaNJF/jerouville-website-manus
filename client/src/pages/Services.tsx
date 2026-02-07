@@ -2,6 +2,7 @@
 Design: Minimalisme Organique Scandinave
 - Présentation détaillée des services
 - Images et descriptions complètes
+- Pas de demande de devis (travail par soumission)
 */
 
 import { Link } from "wouter";
@@ -91,9 +92,9 @@ export default function Services() {
                       <p className="text-lg text-muted-foreground leading-relaxed mb-8">
                         {service.details}
                       </p>
-                      <Link href="/devis">
+                      <Link href="/contact">
                         <Button className="rounded-xl group">
-                          Demander un devis
+                          Nous contacter
                           <ArrowRight size={18} className="ml-2 transition-transform group-hover:translate-x-1" />
                         </Button>
                       </Link>
@@ -125,9 +126,9 @@ export default function Services() {
                       <p className="text-lg text-muted-foreground leading-relaxed mb-8">
                         {service.details}
                       </p>
-                      <Link href="/devis">
+                      <Link href="/contact">
                         <Button className="rounded-xl group">
-                          Demander un devis
+                          Nous contacter
                           <ArrowRight size={18} className="ml-2 transition-transform group-hover:translate-x-1" />
                         </Button>
                       </Link>
@@ -149,11 +150,11 @@ export default function Services() {
                 Vous avez un projet ?
               </h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed">
-                Contactez-nous pour discuter de vos besoins et obtenir un devis gratuit et sans engagement.
+                Contactez-nous pour discuter de vos besoins. Notre équipe étudiera votre projet et vous proposera une solution adaptée.
               </p>
-              <Link href="/devis">
+              <Link href="/contact">
                 <Button size="lg" className="rounded-xl group">
-                  Demander un devis
+                  Nous contacter
                   <ArrowRight size={18} className="ml-2 transition-transform group-hover:translate-x-1" />
                 </Button>
               </Link>
