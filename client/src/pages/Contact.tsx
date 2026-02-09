@@ -37,7 +37,7 @@ export default function Contact() {
                       Belgique
                     </p>
                     <p className="text-sm text-muted-foreground mt-3 italic">
-                      <strong>GPS :</strong> Rue des Mésanges 22, Libramont
+                      <strong>GPS :</strong> rue des Mésanges 22, Libramont
                     </p>
                   </div>
                 </CardContent>
