@@ -80,7 +80,7 @@ export default function Contact() {
                     <h3 className="font-heading font-semibold text-lg mb-2">Horaires</h3>
                     <p className="text-muted-foreground">
                       Lundi - Vendredi : 8h00 - 18h00<br />
-                      Samedi - Dimanche : Fermé
+                      Samedi - Dimanche : fermé
                     </p>
                   </div>
                 </CardContent>
