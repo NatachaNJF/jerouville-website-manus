@@ -32,9 +32,12 @@ export default function Contact() {
                   <div>
                     <h3 className="font-heading font-semibold text-lg mb-2">Adresse</h3>
                     <p className="text-muted-foreground">
-                      Libramont, Quartier Haynol 1<br />
-                      BE6800 Libramont-Chevigny<br />
+                      Rue des Mésanges 22<br />
+                      6800 Libramont<br />
                       Belgique
+                    </p>
+                    <p className="text-sm text-muted-foreground mt-3 italic">
+                      <strong>GPS :</strong> Rue des Mésanges 22, Libramont
                     </p>
                   </div>
                 </CardContent>
