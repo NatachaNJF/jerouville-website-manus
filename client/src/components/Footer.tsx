@@ -22,7 +22,7 @@ export default function Footer() {
               <div className="font-heading font-semibold text-lg">Jérouville SA</div>
             </div>
             <p className="text-muted-foreground text-sm leading-relaxed">
-              Entreprise de construction spécialisée dans les travaux publics et privés au Luxembourg belge depuis plusieurs décennies.
+              Entreprise de construction spécialisée dans les travaux publics et privés située en province du Luxembourg depuis plusieurs décennies.
             </p>
           </div>
 
