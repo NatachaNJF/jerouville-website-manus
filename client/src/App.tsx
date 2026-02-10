@@ -8,6 +8,13 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import Services from "./pages/Services";
+import ServiceEgouts from "./pages/services/ServiceEgouts";
+import ServiceCanalisations from "./pages/services/ServiceCanalisations";
+import ServiceCables from "./pages/services/ServiceCables";
+import ServiceVoiries from "./pages/services/ServiceVoiries";
+import ServiceVoiesFerrees from "./pages/services/ServiceVoiesFerrees";
+import ServiceAmenagement from "./pages/services/ServiceAmenagement";
+import ServiceGenieCivil from "./pages/services/ServiceGenieCivil";
 import APropos from "./pages/APropos";
 import PerformanceCO2 from "./pages/PerformanceCO2";
 import Emploi from "./pages/Emploi";
@@ -22,6 +29,13 @@ function Router() {
       <Switch>
         <Route path="/" component={Home} />
         <Route path="/services" component={Services} />
+        <Route path="/services/egouts" component={ServiceEgouts} />
+        <Route path="/services/canalisations" component={ServiceCanalisations} />
+        <Route path="/services/cables" component={ServiceCables} />
+        <Route path="/services/voiries" component={ServiceVoiries} />
+        <Route path="/services/voies-ferrees" component={ServiceVoiesFerrees} />
+        <Route path="/services/amenagement" component={ServiceAmenagement} />
+        <Route path="/services/genie-civil" component={ServiceGenieCivil} />
         <Route path="/a-propos" component={APropos} />
         <Route path="/performance-co2" component={PerformanceCO2} />
         <Route path="/emploi" component={Emploi} />

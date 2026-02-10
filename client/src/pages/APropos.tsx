@@ -41,7 +41,7 @@ export default function APropos() {
                 <div className="flex items-start gap-4">
                   <Award size={32} className="text-primary flex-shrink-0 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-lg mb-2">certifications</h3>
+                    <h3 className="font-semibold text-lg mb-2">Certifications</h3>
                     <p className="text-muted-foreground">ISO 9001 et VCA pour garantir la qualité et la sécurité</p>
                   </div>
                 </div>
@@ -94,7 +94,7 @@ export default function APropos() {
             </h2>
             <div className="space-y-6 text-lg text-foreground leading-relaxed">
               <p>
-                La direction de Jérouville SA s'engage à maintenir et améliorer continuellement notre système de management de la qualité et de sécurité. Nous nous engageons à :
+                La direction de Jérouville SA s'engage à maintenir et améliorer continuellement notre système de management de la qualité et de sécurité. Nous nous engageons à:
               </p>
               <ul className="space-y-4">
                 <li className="flex items-start gap-3">

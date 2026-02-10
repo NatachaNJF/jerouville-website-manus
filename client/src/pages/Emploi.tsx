@@ -57,7 +57,7 @@ export default function Emploi() {
                 Consultez nos offres d'emploi
               </h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed">
-                Vous serez redirigé vers notre portail de recrutement. Si la redirection ne fonctionne pas, cliquez sur le bouton ci-dessous.
+                Cliquez sur le bouton ci-dessous pour consulter nos offres d'emploi.
               </p>
               <a href="https://odoo.jerouville.be/jobs" target="_blank" rel="noopener noreferrer">
                 <Button 
