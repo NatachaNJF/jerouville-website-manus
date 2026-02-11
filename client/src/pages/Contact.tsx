@@ -33,7 +33,7 @@ export default function Contact() {
                     <h3 className="font-heading font-semibold text-lg mb-2">Adresse</h3>
                     <p className="text-muted-foreground">
                       Libramont, Quartier Haynol 1<br />
-                      BE6800 Libramont-Chevigny<br />
+                      6800 Libramont-Chevigny<br />
                       Belgique
                     </p>
                     <p className="text-sm text-muted-foreground mt-3 italic">
