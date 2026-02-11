@@ -23,9 +23,9 @@ export default function Devis() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Redirect to Google Form with prefilled data
-    const googleFormUrl = "https://docs.google.com/forms/d/e/1FAIpQLScJph48X8nnFD6y2cbCuh_cNXttOnk-yTXV1NLMZ-TGDGVQ2g/viewform";
-    window.open(googleFormUrl, "_blank");
+    // Redirect to Odoo form with prefilled data
+    const odooFormUrl = "https://jerouville.odoo.com/form-b2c";
+    window.location.href = odooFormUrl;
   };
 
   return (
