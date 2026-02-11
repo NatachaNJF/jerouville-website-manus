@@ -39,11 +39,37 @@ export default function ServiceVoiesFerrees() {
       {/* Image Section */}
       <section className="py-16 md:py-20">
         <div className="container">
-          <div className="bg-muted rounded-3xl h-96 md:h-96 flex items-center justify-center text-muted-foreground text-center p-8">
-            <div>
-              <p className="text-lg font-semibold mb-2">Espace pour votre photo</p>
-              <p className="text-sm">Ajoutez une image de vos réalisations</p>
-            </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <img
+              src="/voies2.jpg"
+              alt="Construction voies ferrées 1"
+              className="w-full rounded-3xl object-cover h-80"
+            />
+            <img
+              src="/voies3.jpg"
+              alt="Construction voies ferrées 2"
+              className="w-full rounded-3xl object-cover h-80"
+            />
+            <img
+              src="/voies4.jpg"
+              alt="Construction voies ferrées 3"
+              className="w-full rounded-3xl object-cover h-80"
+            />
+            <img
+              src="/voies5.jpg"
+              alt="Construction voies ferrées 4"
+              className="w-full rounded-3xl object-cover h-80"
+            />
+            <img
+              src="/voies6.jpg"
+              alt="Construction voies ferrées 5"
+              className="w-full rounded-3xl object-cover h-80"
+            />
+            <img
+              src="/posedevoie.jpg"
+              alt="Pose de voie ferrée"
+              className="w-full rounded-3xl object-cover h-80"
+            />
           </div>
         </div>
       </section>

@@ -39,12 +39,11 @@ export default function ServiceCanalisations() {
       {/* Image Section */}
       <section className="py-16 md:py-20">
         <div className="container">
-          <div className="bg-muted rounded-3xl h-96 md:h-96 flex items-center justify-center text-muted-foreground text-center p-8">
-            <div>
-              <p className="text-lg font-semibold mb-2">Espace pour votre photo</p>
-              <p className="text-sm">Ajoutez une image de vos réalisations</p>
-            </div>
-          </div>
+          <img
+            src="/eau.jpg"
+            alt="Pose de canalisations d'eau"
+            className="w-full rounded-3xl object-cover h-96 md:h-96"
+          />
         </div>
       </section>
 
