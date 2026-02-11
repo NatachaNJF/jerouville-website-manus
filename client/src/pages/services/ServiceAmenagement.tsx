@@ -85,19 +85,25 @@ export default function ServiceAmenagement() {
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Demande de devis personnalisée</span>
+                  <span className="text-lg text-muted-foreground">Devis personnalisés et réponse rapide</span>
                 </li>
               </ul>
             </div>
 
             {/* CTA */}
             <div className="pt-8">
-              <Link href="/devis">
+              <p className="text-lg text-muted-foreground mb-6">
+                Vous avez un projet d'aménagement ? Contactez-nous directement pour discuter de vos besoins et obtenir un devis personnalisé.
+              </p>
+              <a href="https://jerouville.odoo.com/form-b2c" target="_blank" rel="noopener noreferrer">
                 <Button size="lg" className="rounded-xl group">
                   Demander un devis
                   <ArrowRight size={18} className="ml-2 transition-transform group-hover:translate-x-1" />
                 </Button>
-              </Link>
+              </a>
+              <p className="text-sm text-muted-foreground mt-4">
+                Nous vous répondrons au plus vite.
+              </p>
             </div>
           </div>
         </div>

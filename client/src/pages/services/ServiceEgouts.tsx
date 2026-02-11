@@ -58,7 +58,7 @@ export default function ServiceEgouts() {
                 À propos de ce service
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                Nous maîtrisons l'installation de tuyauteries d'égout de tous diamètres, la mise en place de regards de visite, et la construction de systèmes de collecte conformes aux normes en vigueur. Notre expertise couvre les projets publics et privés, des petits collecteurs résidentiels aux grands systèmes d'assainissement collectif.
+                Nous maîtrisons la pose d'égout de tous diamètres, la mise en place de regards de visite, et la construction de systèmes de collecte conformes aux normes en vigueur. Notre expertise couvre les projets publics et privés, des petits collecteurs résidentiels aux grands systèmes d'assainissement collectif.
               </p>
             </div>
 
@@ -70,7 +70,7 @@ export default function ServiceEgouts() {
               <ul className="space-y-4">
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Installation de tuyauteries d'égout de tous diamètres</span>
+                  <span className="text-lg text-muted-foreground">Pose d'égout de tous diamètres</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>

@@ -42,7 +42,7 @@ export default function ServiceCanalisations() {
           <img
             src="/eau.jpg"
             alt="Pose de canalisations d'eau"
-            className="w-full rounded-3xl object-cover h-96 md:h-96"
+            className="w-full rounded-3xl object-contain h-auto max-h-96"
           />
         </div>
       </section>

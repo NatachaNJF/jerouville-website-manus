@@ -4,7 +4,7 @@ import { CheckCircle, Award, Users } from "lucide-react";
 export default function APropos() {
   return (
     <div className="min-h-screen">
-      <section className="py-12 md:py-16 bg-accent/30">
+      <section className="relative h-screen flex items-center bg-accent/30">
         <div className="container">
           <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
             À propos de nous
@@ -23,10 +23,10 @@ export default function APropos() {
                 Notre histoire
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                Depuis plusieurs décennies, Jérouville SA réalise des travaux publics et privés de qualité. Situés au centre de la province du Luxembourg, nous travaillons dans toute la Wallonie. Notre expertise couvre l'ensemble des infrastructures essentielles : égouts, canalisations, voiries, câbles et voies ferrées.
+                Depuis plusieurs décennies, Jérouville SA s'est imposée comme un acteur majeur des travaux d'infrastructure en Wallonie. Basée au centre de la province du Luxembourg, notre entreprise intervient sur l'ensemble du territoire régional pour réaliser des projets complexes et variés.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Notre engagement envers la qualité, la sécurité et le respect de l'environnement guide toutes nos actions.
+                Nos clients nous font confiance pour notre rigueur, notre savoir-faire technique et notre capacité à mener à bien des chantiers de grande envergure. Chaque projet est une opportunité de démontrer notre engagement envers l'excellence.
               </p>
             </div>
             <div className="bg-muted rounded-3xl p-12">
@@ -48,8 +48,8 @@ export default function APropos() {
                 <div className="flex items-start gap-4">
                   <CheckCircle size={32} className="text-primary flex-shrink-0 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-lg mb-2">Expertise reconnue</h3>
-                    <p className="text-muted-foreground">Travaux pour les plus grands clients publics et privés</p>
+                    <h3 className="font-semibold text-lg mb-2">Expérience confirmée</h3>
+                    <p className="text-muted-foreground">Partenaire de confiance des collectivités et entreprises wallonnes</p>
                   </div>
                 </div>
               </div>
@@ -94,7 +94,7 @@ export default function APropos() {
             </h2>
             <div className="space-y-6 text-lg text-foreground leading-relaxed">
               <p>
-                La direction de Jérouville SA s'engage à maintenir et améliorer continuellement notre système de management de la qualité et de sécurité. Nous nous engageons à:
+                La direction de Jérouville SA s'engage à maintenir et améliorer continuellement notre système de management de la qualité et de sécurité. Nous nous engageons à :
               </p>
               <ul className="space-y-4">
                 <li className="flex items-start gap-3">

@@ -1,7 +1,7 @@
 export default function RGPD() {
   return (
     <div className="min-h-screen">
-      <section className="py-20 md:py-32 bg-accent/30">
+      <section className="relative h-screen flex items-center bg-accent/30">
         <div className="container">
           <h1 className="font-heading text-5xl md:text-6xl font-semibold text-foreground mb-6">
             Politique de confidentialité

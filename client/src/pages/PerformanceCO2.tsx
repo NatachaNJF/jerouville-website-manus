@@ -6,7 +6,7 @@ import { ArrowRight, Leaf, TrendingDown, TrendingUp, Target, Zap, Users } from "
 export default function PerformanceCO2() {
   return (
     <div className="min-h-screen">
-      <section className="py-12 md:py-16 bg-accent/30">
+      <section className="relative h-screen flex items-center bg-accent/30">
         <div className="container">
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary text-primary-foreground text-sm font-medium mb-3">

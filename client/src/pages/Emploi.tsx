@@ -8,7 +8,7 @@ export default function Emploi() {
 
   return (
     <div className="min-h-screen">
-      <section className="py-12 md:py-16 bg-accent/30">
+      <section className="relative h-screen flex items-center bg-accent/30">
         <div className="container">
           <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
             Rejoignez notre équipe
