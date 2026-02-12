@@ -9,7 +9,7 @@ export default function APropos() {
           <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
             À propos de nous
           </h1>
-          <p className="text-base md:text-lg text-muted-foreground max-w-full whitespace-nowrap overflow-x-auto">
+          <p className="text-base md:text-lg text-muted-foreground max-w-full">
             Jérouville SA : une entreprise de construction wallonne engagée dans l'excellence depuis plusieurs décennies.
           </p>
         </div>

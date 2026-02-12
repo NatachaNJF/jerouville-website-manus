@@ -6,7 +6,7 @@ export default function RGPD() {
           <h1 className="font-heading text-5xl md:text-6xl font-semibold text-foreground mb-6">
             Politique de confidentialité
           </h1>
-          <p className="text-xl text-muted-foreground max-w-full whitespace-nowrap overflow-x-auto">
+          <p className="text-xl text-muted-foreground max-w-full">
             Protection de vos données à caractère personnel
           </p>
         </div>

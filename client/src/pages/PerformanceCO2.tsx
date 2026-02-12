@@ -16,7 +16,7 @@ export default function PerformanceCO2() {
             <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
               Notre échelle de performance CO2
             </h1>
-            <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-full whitespace-nowrap overflow-x-auto">
+            <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-full">
               Jérouville SA s'engage dans une démarche de réduction de son empreinte carbone.
             </p>
           </div>

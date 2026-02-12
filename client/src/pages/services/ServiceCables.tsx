@@ -29,7 +29,7 @@ export default function ServiceCables() {
             <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
               Pose de câbles téléphoniques et électriques
             </h1>
-            <p className="text-base md:text-lg text-muted-foreground leading-relaxed whitespace-nowrap overflow-x-auto">
+            <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
               Installation de réseaux de télécommunication et d'alimentation électrique souterrains avec expertise professionnelle.
             </p>
           </div>

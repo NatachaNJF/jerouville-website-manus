@@ -29,7 +29,7 @@ export default function ServiceVoiesFerrees() {
             <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
               Construction et entretien de voies ferrées
             </h1>
-            <p className="text-base md:text-lg text-muted-foreground leading-relaxed whitespace-nowrap overflow-x-auto">
+            <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
               Travaux ferroviaires spécialisés conformes aux standards Infrabel avec équipements spécialisés et équipes qualifiées.
             </p>
           </div>
