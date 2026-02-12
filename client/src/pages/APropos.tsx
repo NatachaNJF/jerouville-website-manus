@@ -57,75 +57,71 @@ export default function APropos() {
             </div>
           </div>
 
-          {/* Pourquoi nous choisir */}
+          {/* Certifications */}
           <div className="mb-16">
             <h2 className="font-heading text-3xl font-semibold text-foreground mb-8">
-              Pourquoi nous choisir
+              Nos certifications
             </h2>
-            <div className="grid md:grid-cols-3 gap-8">
+            <div className="grid md:grid-cols-2 gap-8">
               <Card className="rounded-3xl">
                 <CardContent className="p-8">
                   <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
                     <Award size={28} className="text-primary" />
                   </div>
-                  <h3 className="font-heading text-2xl font-semibold mb-4">Certifications</h3>
+                  <h3 className="font-heading text-2xl font-semibold mb-4">ISO 9001</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    ISO 9001 et VCA : nos certifications garantissent la qualité, la sécurité et la conformité réglementaire dans chaque projet.
+                    Certification de management de la qualité qui garantit nos processus, notre organisation et notre engagement envers l'excellence dans tous nos projets.
                   </p>
                 </CardContent>
               </Card>
               <Card className="rounded-3xl">
                 <CardContent className="p-8">
                   <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
-                    <Zap size={28} className="text-primary" />
+                    <Award size={28} className="text-primary" />
                   </div>
-                  <h3 className="font-heading text-2xl font-semibold mb-4">Expertise spécialisée</h3>
+                  <h3 className="font-heading text-2xl font-semibold mb-4">VCA</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    Nous maîtrisons tous les domaines des infrastructures : égouts, eau, gaz, électricité, voiries, ferroviaire et génie civil.
-                  </p>
-                </CardContent>
-              </Card>
-              <Card className="rounded-3xl">
-                <CardContent className="p-8">
-                  <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
-                    <Users size={28} className="text-primary" />
-                  </div>
-                  <h3 className="font-heading text-2xl font-semibold mb-4">Partenariat durable</h3>
-                  <p className="text-muted-foreground leading-relaxed">
-                    Nous écoutons, nous comprenons vos enjeux, et nous construisons des solutions adaptées à vos besoins à long terme.
+                    Certification de sécurité et de santé au travail qui démontre notre engagement pour la prévention des risques et la protection de nos équipes.
                   </p>
                 </CardContent>
               </Card>
             </div>
           </div>
 
-          {/* Nos valeurs */}
+          {/* Engagement de la direction */}
           <div className="bg-gradient-to-br from-primary/10 to-accent/20 rounded-3xl p-12 md:p-16">
             <h2 className="font-heading text-4xl font-semibold text-foreground mb-8">
-              Nos valeurs fondamentales
+              Engagement de la direction
             </h2>
             <div className="space-y-6 text-lg text-foreground leading-relaxed">
               <p>
-                Chez Jérouville SA, nous guidons chaque décision par quatre principes inébranlables :
+                La direction de Jérouville SA s'engage à maintenir et améliorer continuellement notre système de management de la qualité et de sécurité. Nous nous engageons à :
               </p>
               <ul className="space-y-4">
                 <li className="flex items-start gap-3">
                   <CheckCircle size={24} className="text-primary flex-shrink-0 mt-0.5" />
-                  <span><strong>Excellence</strong> : Nous ne nous contentons jamais de "bon" ; nous visons l'excellence dans chaque détail.</span>
+                  <span>Fournir les ressources nécessaires pour atteindre nos objectifs de qualité et de sécurité</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <CheckCircle size={24} className="text-primary flex-shrink-0 mt-0.5" />
-                  <span><strong>Sécurité</strong> : La protection de nos équipes et du public est non-négociable. Zéro accident est notre objectif.</span>
+                  <span>Former et sensibiliser nos équipes aux normes et aux bonnes pratiques</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <CheckCircle size={24} className="text-primary flex-shrink-0 mt-0.5" />
-                  <span><strong>Durabilité</strong> : Nous construisons pour les générations futures, en minimisant notre impact environnemental.</span>
+                  <span>Respecter la législation et les réglementations applicables</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <CheckCircle size={24} className="text-primary flex-shrink-0 mt-0.5" />
-                  <span><strong>Intégrité</strong> : Nous tenons nos engagements, nous communiquons avec transparence, et nous agissons avec honnêteté.</span>
+                  <span>Réduire notre empreinte environnementale et promouvoir la durabilité</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <CheckCircle size={24} className="text-primary flex-shrink-0 mt-0.5" />
+                  <span>Écouter et répondre aux attentes de nos clients, collaborateurs et partenaires</span>
                 </li>
               </ul>
+              <p className="mt-8 font-semibold">
+                Cet engagement est au cœur de notre stratégie et guide toutes nos décisions et actions.
+              </p>
             </div>
           </div>
         </div>
