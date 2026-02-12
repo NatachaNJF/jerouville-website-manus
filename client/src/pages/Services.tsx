@@ -65,7 +65,7 @@ export default function Services() {
             <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
               Nos services
             </h1>
-            <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
+            <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-full">
               Une expertise complète dans tous les domaines des travaux d'infrastructure publics et privés.
             </p>
           </div>

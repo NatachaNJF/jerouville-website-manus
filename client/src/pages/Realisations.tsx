@@ -11,7 +11,7 @@ export default function Realisations() {
           <h1 className="font-heading text-5xl md:text-6xl font-semibold text-foreground mb-6">
             Nos réalisations
           </h1>
-          <p className="text-xl text-muted-foreground max-w-3xl">
+          <p className="text-xl text-muted-foreground max-w-full">
             Découvrez les projets que nous avons menés à bien pour nos clients publics et privés.
           </p>
         </div>

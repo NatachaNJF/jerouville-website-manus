@@ -9,7 +9,7 @@ export default function Contact() {
           <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
             Nous contacter
           </h1>
-          <p className="text-base md:text-lg text-muted-foreground max-w-3xl">
+          <p className="text-base md:text-lg text-muted-foreground max-w-full">
             Vous avez une question ou un projet ? Notre équipe est à votre écoute.
           </p>
         </div>
