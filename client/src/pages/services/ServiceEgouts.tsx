@@ -8,7 +8,7 @@ Design: Minimalisme Organique Scandinave
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, ArrowLeft, Hammer } from "lucide-react";
+import { ArrowRight, ArrowLeft } from "lucide-react";
 
 export default function ServiceEgouts() {
   return (
@@ -24,7 +24,7 @@ export default function ServiceEgouts() {
           </Link>
           <div className="max-w-3xl">
             <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
-              <Hammer size={28} className="text-primary" />
+              <img src="https://private-us-east-1.manuscdn.com/sessionFile/ltJtUvczcY3Wqb4KhxLfLX/sandbox/BrHpE3oxiLuLGm8nQp2qA7-img-1_1770891051000_na1fn_aWNvbi1lZ291dC13YXRlcg.png" alt="Égout" className="w-8 h-8" />
             </div>
             <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
               Pose d'égouts et de collecteurs
