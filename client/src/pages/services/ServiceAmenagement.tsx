@@ -51,53 +51,75 @@ export default function ServiceAmenagement() {
       <section className="py-16 md:py-20">
         <div className="container max-w-3xl">
           <div className="space-y-12">
-            {/* Description */}
+            {/* The Vision */}
             <div>
               <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
-                À propos de ce service
+                Transformer votre propriété
               </h2>
-              <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                Nous proposons des solutions complètes d'aménagement pour les particuliers, incluant le terrassement, la création d'allées, l'aménagement paysager et les travaux de drainage. Nos équipes travaillent en étroite collaboration avec vous pour réaliser vos projets selon vos souhaits et votre budget.
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                Votre terrain est un espace à valoriser. Qu'il s'agisse de créer une allée d'accès, de niveler un terrain en pente, d'installer un système de drainage ou de réaliser un aménagement paysager, nous transformons vos idées en réalité. Nous écoutons vos souhaits et les adaptons à votre budget et aux contraintes du terrain.
               </p>
             </div>
 
-            {/* Services Details */}
+            {/* Our Process */}
             <div>
               <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
-                Nos compétences
+                Notre processus
               </h2>
-              <ul className="space-y-4">
+              <div className="space-y-6">
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Écoute et diagnostic</h3>
+                  <p className="text-muted-foreground">Nous visitons votre propriété, écoutons vos besoins et évaluons les contraintes géotechniques et hydrologiques pour proposer la meilleure solution.</p>
+                </div>
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Devis transparent</h3>
+                  <p className="text-muted-foreground">Nous établissons un devis détaillé et sans surprise, avec un calendrier réaliste et des matériaux de qualité.</p>
+                </div>
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Exécution soignée</h3>
+                  <p className="text-muted-foreground">Nos équipes travaillent avec rigueur et respect de votre propriété, en minimisant les nuisances et en nettoyant régulièrement le chantier.</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Services */}
+            <div>
+              <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
+                Services proposés
+              </h2>
+              <ul className="space-y-3">
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
                   <span className="text-lg text-muted-foreground">Terrassement et nivellement de terrain</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Création d'allées et de chemins d'accès</span>
+                  <span className="text-lg text-muted-foreground">Création d'allées et chemins d'accès</span>
+                </li>
+                <li className="flex gap-4">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <span className="text-lg text-muted-foreground">Systèmes de drainage et évacuation d'eau</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
                   <span className="text-lg text-muted-foreground">Aménagement paysager et plantations</span>
                 </li>
-                <li className="flex gap-4">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Travaux de drainage et d'évacuation d'eau</span>
-                </li>
-                <li className="flex gap-4">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Demande de devis personnalisée</span>
-                </li>
               </ul>
             </div>
 
             {/* CTA */}
-            <div className="pt-8">
-              <Link href="/devis">
-                <Button size="lg" className="rounded-xl group">
-                  Demander un devis
-                  <ArrowRight size={18} className="ml-2 transition-transform group-hover:translate-x-1" />
-                </Button>
-              </Link>
+            <div className="pt-8 space-y-4">
+              <div>
+                <p className="text-muted-foreground mb-4">
+                  Remplissez directement votre demande de devis via notre système Odoo. Nous vous répondrons au plus vite.
+                </p>
+                <a href="https://jerouville.odoo.com/form-b2c" target="_blank" rel="noopener noreferrer">
+                  <Button size="lg" className="rounded-xl group">
+                    Demander un devis
+                    <ArrowRight size={18} className="ml-2 transition-transform group-hover:translate-x-1" />
+                  </Button>
+                </a>
+              </div>
             </div>
           </div>
         </div>

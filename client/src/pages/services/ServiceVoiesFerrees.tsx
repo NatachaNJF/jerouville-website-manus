@@ -78,41 +78,58 @@ export default function ServiceVoiesFerrees() {
       <section className="py-16 md:py-20">
         <div className="container max-w-3xl">
           <div className="space-y-12">
-            {/* Description */}
+            {/* The Challenge */}
             <div>
               <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
-                À propos de ce service
+                La mobilité ferroviaire en Wallonie
               </h2>
-              <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                Nous réalisons des travaux de construction et de maintenance de voies ferrées, incluant la pose de rails, de traverses et de ballast, en conformité avec les standards Infrabel. Notre expertise couvre les travaux de renouvellement, d'extension et de maintenance des infrastructures ferroviaires.
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                Les voies ferrées sont les artères du transport de passagers et de marchandises. Une infrastructure ferroviaire défaillante compromet la mobilité régionale et l'économie. Nous travaillons selon les standards Infrabel les plus stricts pour garantir des voies sûres, fiables et performantes.
               </p>
             </div>
 
-            {/* Services Details */}
+            {/* Our Expertise */}
             <div>
               <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
-                Nos compétences
+                Notre expertise ferroviaire
               </h2>
-              <ul className="space-y-4">
+              <div className="space-y-6">
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Précision millimétrique</h3>
+                  <p className="text-muted-foreground">Les rails doivent être posés avec une précision extrême pour assurer la sécurité et le confort des passagers. Nous utilisons des équipements de mesure de haute précision.</p>
+                </div>
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Conformité Infrabel</h3>
+                  <p className="text-muted-foreground">Nos équipes sont certifiées et nos méthodes validées par Infrabel, l'opérateur ferroviaire belge. Chaque intervention respecte les protocoles de sécurité stricts.</p>
+                </div>
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Continuité de service</h3>
+                  <p className="text-muted-foreground">Nous coordonnons les travaux pour minimiser les interruptions de trafic et respecter les calendriers serrés imposés par l'exploitation ferroviaire.</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Services */}
+            <div>
+              <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
+                Domaines de spécialisation
+              </h2>
+              <ul className="space-y-3">
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Pose de rails et de traverses</span>
+                  <span className="text-lg text-muted-foreground">Pose de rails et traverses en conformité Infrabel</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Mise en place de ballast et de géotextile</span>
+                  <span className="text-lg text-muted-foreground">Mise en place de ballast et géotextile</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Travaux de renouvellement de voies existantes</span>
+                  <span className="text-lg text-muted-foreground">Renouvellement de voies existantes</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Maintenance préventive et corrective</span>
-                </li>
-                <li className="flex gap-4">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Conformité aux standards Infrabel</span>
+                  <span className="text-lg text-muted-foreground">Maintenance préventive et interventions d'urgence</span>
                 </li>
               </ul>
             </div>

@@ -52,41 +52,58 @@ export default function ServiceVoiries() {
       <section className="py-16 md:py-20">
         <div className="container max-w-3xl">
           <div className="space-y-12">
-            {/* Description */}
+            {/* The Challenge */}
             <div>
               <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
-                À propos de ce service
+                Des routes qui durent
               </h2>
-              <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                Nous réalisons des travaux de construction et de maintenance de voiries, incluant la préparation du terrain, la pose de couches de fondation, et la mise en place de revêtements routiers. Nos équipes interviennent sur des projets publics et privés, du terrassement à la finition.
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                Une voirie de qualité est un investissement public majeur qui doit résister aux conditions climatiques, au trafic intensif et au temps. Une mauvaise construction entraîne des nids-de-poule, des affaissements et des coûts de maintenance exponentiels. Nous construisons des routes solides, durables et sécurisées.
               </p>
             </div>
 
-            {/* Services Details */}
+            {/* Our Method */}
             <div>
               <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
-                Nos compétences
+                Notre méthode
               </h2>
-              <ul className="space-y-4">
+              <div className="space-y-6">
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Fondations solides</h3>
+                  <p className="text-muted-foreground">Nous préparons minutieusement le terrain et posons des couches de fondation optimales pour éviter les tassements différentiels et les déformations.</p>
+                </div>
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Matériaux de qualité</h3>
+                  <p className="text-muted-foreground">Nous sélectionnons des matériaux certifiés et adaptés aux conditions locales pour garantir une durabilité maximale.</p>
+                </div>
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Contrôle rigoureux</h3>
+                  <p className="text-muted-foreground">Chaque étape est contrôlée : compactage, épaisseurs, alignements. Aucun détail n'est laissé au hasard.</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Services */}
+            <div>
+              <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
+                Domaines d'intervention
+              </h2>
+              <ul className="space-y-3">
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Terrassement et préparation du terrain</span>
+                  <span className="text-lg text-muted-foreground">Construction de voiries neuves (routes, rues, accès)</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Pose de couches de fondation et de base</span>
+                  <span className="text-lg text-muted-foreground">Renforcement et réfection de voiries existantes</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Mise en place de revêtements routiers (asphalte, béton)</span>
+                  <span className="text-lg text-muted-foreground">Finitions : marquages, signalisation, accotements</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Maintenance et réparation de voiries existantes</span>
-                </li>
-                <li className="flex gap-4">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Aménagement d'accotements et de marquages</span>
+                  <span className="text-lg text-muted-foreground">Maintenance préventive et réparations d'urgence</span>
                 </li>
               </ul>
             </div>

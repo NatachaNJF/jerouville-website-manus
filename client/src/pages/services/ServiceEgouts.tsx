@@ -52,41 +52,58 @@ export default function ServiceEgouts() {
       <section className="py-16 md:py-20">
         <div className="container max-w-3xl">
           <div className="space-y-12">
-            {/* Description */}
+            {/* The Challenge */}
             <div>
               <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
-                À propos de ce service
+                L'enjeu
               </h2>
-              <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                Nous maîtrisons l'installation de tuyauteries d'égout de tous diamètres, la mise en place de regards de visite, et la construction de systèmes de collecte conformes aux normes en vigueur. Notre expertise couvre les projets publics et privés, des petits collecteurs résidentiels aux grands systèmes d'assainissement collectif.
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                L'assainissement est l'infrastructure invisible qui garantit la santé publique et la durabilité environnementale. Des collecteurs défaillants peuvent causer des dommages écologiques majeurs et des coûts de réparation considérables. Nous concevons des systèmes robustes et durables qui fonctionnent sans faille pendant décennies.
               </p>
             </div>
 
-            {/* Services Details */}
+            {/* Our Approach */}
             <div>
               <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
-                Nos compétences
+                Notre approche
               </h2>
-              <ul className="space-y-4">
+              <div className="space-y-6">
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Diagnostic précis</h3>
+                  <p className="text-muted-foreground">Nous étudions chaque site en détail pour dimensionner correctement les collecteurs et anticiper les défis géotechniques.</p>
+                </div>
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Qualité d'exécution</h3>
+                  <p className="text-muted-foreground">Chaque joint, chaque pente, chaque regard est réalisé selon les standards les plus stricts pour éviter infiltrations et dysfonctionnements.</p>
+                </div>
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Conformité environnementale</h3>
+                  <p className="text-muted-foreground">Nos installations protègent les nappes phréatiques et les cours d'eau, en respectant les réglementations wallonnes les plus exigeantes.</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Scope of Work */}
+            <div>
+              <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
+                Domaines d'intervention
+              </h2>
+              <ul className="space-y-3">
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Installation de tuyauteries d'égout de tous diamètres</span>
+                  <span className="text-lg text-muted-foreground">Pose de conduites de tous diamètres (DN 100 à DN 800+)</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Mise en place de regards de visite et de chambres d'inspection</span>
+                  <span className="text-lg text-muted-foreground">Regards de visite, chambres d'inspection et postes de relèvement</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Construction de systèmes de collecte conformes aux normes</span>
+                  <span className="text-lg text-muted-foreground">Réseaux d'assainissement collectif et autonome</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Travaux d'assainissement collectif et individuel</span>
-                </li>
-                <li className="flex gap-4">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Maintenance et réparation de réseaux d'égout existants</span>
+                  <span className="text-lg text-muted-foreground">Réhabilitation et curage de réseaux existants</span>
                 </li>
               </ul>
             </div>

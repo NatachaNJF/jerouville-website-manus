@@ -51,41 +51,58 @@ export default function ServiceCables() {
       <section className="py-16 md:py-20">
         <div className="container max-w-3xl">
           <div className="space-y-12">
-            {/* Description */}
+            {/* The Challenge */}
             <div>
               <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
-                À propos de ce service
+                Connecter les territoires
               </h2>
-              <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                Nos équipes maîtrisent l'installation de câbles électriques et de télécommunication en souterrain, incluant la pose de gaines de protection et la mise en place de chambres de tirage. Nous garantissons une installation sécurisée et conforme aux normes en vigueur.
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                L'électricité et les télécommunications sont les artères numériques et énergétiques de nos sociétés. Une pose de câble mal exécutée peut causer des interruptions de service, des dégâts matériels ou des risques de sécurité. Nous garantissons des réseaux souterrains robustes, sécurisés et performants.
               </p>
             </div>
 
-            {/* Services Details */}
+            {/* Our Strengths */}
             <div>
               <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
-                Nos compétences
+                Nos atouts
               </h2>
-              <ul className="space-y-4">
+              <div className="space-y-6">
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Technologie de pointe</h3>
+                  <p className="text-muted-foreground">Nous utilisons des équipements modernes pour le forage, la pose et la protection des câbles, minimisant les risques et optimisant les délais.</p>
+                </div>
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Sécurité maximale</h3>
+                  <p className="text-muted-foreground">Chaque câble est posé avec les protections appropriées (gaines, conduits) et marqué clairement pour éviter les endommagements futurs.</p>
+                </div>
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Respect des normes</h3>
+                  <p className="text-muted-foreground">Nos interventions suivent les standards CENELEC, les règles de sécurité électrique et les protocoles de télécommunication en vigueur.</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Scope */}
+            <div>
+              <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
+                Champs d'action
+              </h2>
+              <ul className="space-y-3">
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Installation de câbles électriques souterrains</span>
+                  <span className="text-lg text-muted-foreground">Réseaux électriques basse et moyenne tension</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Pose de câbles de télécommunication et fibre optique</span>
+                  <span className="text-lg text-muted-foreground">Câbles de télécommunication (fibre optique, cuivre)</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Mise en place de gaines de protection et de canalisations</span>
+                  <span className="text-lg text-muted-foreground">Forage horizontal et tranchées de câbles</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Construction de chambres de tirage et de jonction</span>
-                </li>
-                <li className="flex gap-4">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Respect des normes de sécurité électrique</span>
+                  <span className="text-lg text-muted-foreground">Raccordements et tests de continuité</span>
                 </li>
               </ul>
             </div>

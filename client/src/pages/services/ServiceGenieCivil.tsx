@@ -52,41 +52,58 @@ export default function ServiceGenieCivil() {
       <section className="py-16 md:py-20">
         <div className="container max-w-3xl">
           <div className="space-y-12">
-            {/* Description */}
+            {/* The Challenge */}
             <div>
               <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
-                À propos de ce service
+                Construire pour les générations futures
               </h2>
-              <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                Nos équipes interviennent sur des projets de génie civil complexes, incluant la construction de ponts, de viaducs, de tunnels et d'autres ouvrages d'art. Nous maîtrisons les techniques modernes de construction et assurons la conformité avec les normes les plus strictes.
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                Les grands ouvrages d'art—ponts, viaducs, tunnels, murs de soutènement—sont des défis techniques majeurs qui exigent une expertise rare. Une erreur de conception ou d'exécution peut avoir des conséquences catastrophiques. Nous concevons et réalisons des structures durables, sûres et esthétiques.
               </p>
             </div>
 
-            {/* Services Details */}
+            {/* Our Capabilities */}
             <div>
               <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
-                Nos compétences
+                Nos capacités
               </h2>
-              <ul className="space-y-4">
+              <div className="space-y-6">
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Ingénierie avancée</h3>
+                  <p className="text-muted-foreground">Nous collaborons avec des ingénieurs spécialisés pour concevoir des structures optimales, en tenant compte des charges, des conditions géotechniques et des impacts environnementaux.</p>
+                </div>
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Techniques modernes</h3>
+                  <p className="text-muted-foreground">Nous utilisons des équipements de pointe et des méthodes éprouvées pour minimiser les délais, les risques et les impacts sur l'environnement.</p>
+                </div>
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Conformité absolue</h3>
+                  <p className="text-muted-foreground">Chaque ouvrage respecte les normes Eurocode, les standards de sécurité belges et les exigences environnementales les plus strictes.</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Services */}
+            <div>
+              <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
+                Domaines de compétence
+              </h2>
+              <ul className="space-y-3">
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Construction de ponts et de viaducs</span>
+                  <span className="text-lg text-muted-foreground">Construction de ponts et viaducs (béton, acier, mixte)</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Réalisation de tunnels et d'ouvrages souterrains</span>
+                  <span className="text-lg text-muted-foreground">Tunnels et ouvrages souterrains</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Construction de murs de soutènement et de talus</span>
+                  <span className="text-lg text-muted-foreground">Murs de soutènement et stabilisation de talus</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Travaux de fondation et de stabilisation</span>
-                </li>
-                <li className="flex gap-4">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Respect des normes de sécurité et de qualité</span>
+                  <span className="text-lg text-muted-foreground">Fondations spéciales et travaux géotechniques</span>
                 </li>
               </ul>
             </div>
