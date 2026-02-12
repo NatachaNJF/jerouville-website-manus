@@ -29,7 +29,7 @@ export default function ServiceCanalisations() {
             <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
               Pose de canalisations de gaz et d'eau
             </h1>
-            <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
+            <p className="text-base md:text-lg text-muted-foreground leading-relaxed whitespace-nowrap overflow-x-auto">
               Mise en place de réseaux de distribution d'eau potable et de gaz avec expertise technique et respect des normes.
             </p>
           </div>

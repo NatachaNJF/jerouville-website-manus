@@ -13,7 +13,7 @@ export default function Emploi() {
           <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
             Rejoignez notre équipe
           </h1>
-          <p className="text-base md:text-lg text-muted-foreground max-w-full">
+          <p className="text-base md:text-lg text-muted-foreground max-w-full whitespace-nowrap overflow-x-auto">
             Jérouville SA recrute des talents pour renforcer ses équipes. Découvrez nos offres d'emploi.
           </p>
         </div>

@@ -29,7 +29,7 @@ export default function ServiceEgouts() {
             <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
               Pose d'égouts et de collecteurs
             </h1>
-            <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
+            <p className="text-base md:text-lg text-muted-foreground leading-relaxed whitespace-nowrap overflow-x-auto">
               Installation professionnelle de systèmes d'évacuation et de collecte des eaux usées pour infrastructures publiques et privées.
             </p>
           </div>

@@ -29,7 +29,7 @@ export default function ServiceGenieCivil() {
             <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
               Génie civil et ouvrages d'art
             </h1>
-            <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
+            <p className="text-base md:text-lg text-muted-foreground leading-relaxed whitespace-nowrap overflow-x-auto">
               Réalisation d'ouvrages d'art et de structures complexes avec expertise technique et respect des normes.
             </p>
           </div>

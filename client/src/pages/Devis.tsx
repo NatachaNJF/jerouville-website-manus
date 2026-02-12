@@ -35,7 +35,7 @@ export default function Devis() {
           <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
             Demander un devis
           </h1>
-          <p className="text-base md:text-lg text-muted-foreground max-w-full">
+          <p className="text-base md:text-lg text-muted-foreground max-w-full whitespace-nowrap overflow-x-auto">
             Remplissez ce formulaire pour nous décrire votre projet de terrassement ou d'aménagement. Notre équipe vous répondra dans les meilleurs délais.
           </p>
         </div>

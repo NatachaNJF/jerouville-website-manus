@@ -29,7 +29,7 @@ export default function ServiceVoiries() {
             <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
               Construction et entretien de voirie
             </h1>
-            <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
+            <p className="text-base md:text-lg text-muted-foreground leading-relaxed whitespace-nowrap overflow-x-auto">
               Construction et maintenance de voiries publiques et privées avec expertise technique et respect des normes.
             </p>
           </div>
