@@ -50,7 +50,7 @@ export default function Home() {
 
         {/* Hero Content */}
         <div className="container relative z-10">
-          <div className="max-w-2xl animate-in fade-in slide-in-from-bottom-4 duration-700">
+          <div className="w-full animate-in fade-in slide-in-from-bottom-4 duration-700">
             <Link href="/performance-co2">
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-6 cursor-pointer hover:bg-primary/20 transition-colors">
                 <Leaf size={16} />
@@ -83,7 +83,7 @@ export default function Home() {
       {/* Services Section */}
       <section className="py-24 md:py-32">
         <div className="container">
-          <div className="max-w-3xl mb-16 animate-in fade-in slide-in-from-bottom-2 duration-500">
+          <div className="w-full mb-16 animate-in fade-in slide-in-from-bottom-2 duration-500">
             <h2 className="font-heading text-4xl md:text-5xl font-semibold text-foreground mb-6">
               Notre expertise au service de vos projets
             </h2>
@@ -124,7 +124,7 @@ export default function Home() {
       {/* CO2 Performance Teaser */}
       <section className="py-24 md:py-32 bg-accent/30">
         <div className="container">
-          <div className="max-w-4xl mx-auto">
+          <div className="w-full">
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div className="animate-in fade-in slide-in-from-left-4 duration-700">
                 <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary text-primary-foreground text-sm font-medium mb-6">

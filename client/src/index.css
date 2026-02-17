@@ -150,6 +150,12 @@ Design Philosophy: Minimalisme Organique Scandinave
     font-family: var(--font-heading);
     font-weight: 600;
   }
+  h1 {
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+  }
   button:not(:disabled),
   [role="button"]:not([aria-disabled="true"]),
   [type="button"]:not(:disabled),

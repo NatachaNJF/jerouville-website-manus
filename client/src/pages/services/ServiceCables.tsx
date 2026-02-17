@@ -22,7 +22,7 @@ export default function ServiceCables() {
               Retour aux services
             </Button>
           </Link>
-          <div className="max-w-3xl">
+          <div className="w-full">
             <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
               <Cable size={28} className="text-primary" />
             </div>

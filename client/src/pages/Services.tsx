@@ -61,7 +61,7 @@ export default function Services() {
       {/* Hero Section */}
       <section className="py-12 md:py-16 bg-accent/30">
         <div className="container">
-          <div className="max-w-3xl">
+          <div className="w-full">
             <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
               Nos services
             </h1>
