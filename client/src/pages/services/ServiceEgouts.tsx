@@ -24,7 +24,7 @@ export default function ServiceEgouts() {
           </Link>
           <div className="w-full">
             <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
-              <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/QiJtBBfaiwbkxHYr.png" alt="Égout" className="w-8 h-8" />
+              <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/dzmEKQaCWyPcXetb.png" alt="Égout" className="w-8 h-8" />
             </div>
             <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
               Pose d'égouts et de collecteurs
