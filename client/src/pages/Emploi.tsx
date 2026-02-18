@@ -1,7 +1,8 @@
 import { useEffect } from "react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Briefcase, Users, Heart } from "lucide-react";
+import { Briefcase, Users, Heart, ArrowRight } from "lucide-react";
+import { Link } from "wouter";
 
 export default function Emploi() {
   // Pas de redirection automatique - l'utilisateur clique sur le bouton
@@ -67,6 +68,61 @@ export default function Emploi() {
                   Voir les offres d'emploi
                 </Button>
               </a>
+            </CardContent>
+          </Card>
+
+          {/* Particularités du poste */}
+          <Card className="rounded-3xl mt-12">
+            <CardContent className="p-12 md:p-16">
+              <h2 className="font-heading text-3xl font-semibold text-foreground mb-6">
+                Bon à savoir avant de postuler
+              </h2>
+              <p className="text-lg text-muted-foreground leading-relaxed mb-6">
+                Nos métiers s'exercent dans un environnement exigeant. En toute transparence, voici les particularités liées à nos postes de chantier :
+              </p>
+              <ul className="space-y-3">
+                {[
+                  "Travail en extérieur, quelles que soient les conditions météorologiques",
+                  "Travail physique nécessitant une bonne condition générale",
+                  "Prestations possibles le week-end selon les chantiers",
+                  "Prestations possibles de nuit selon les projets",
+                  "Prestations possibles les jours fériés en fonction des plannings",
+                ].map((item, i) => (
+                  <li key={i} className="flex items-start gap-4">
+                    <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                    <span className="text-lg text-muted-foreground">{item}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="text-muted-foreground mt-6 leading-relaxed">
+                Ces conditions sont compensées conformément à la législation et aux conventions collectives en vigueur.
+              </p>
+            </CardContent>
+          </Card>
+
+          {/* Candidature spontanée */}
+          <Card className="rounded-3xl mt-12">
+            <CardContent className="p-12 md:p-16">
+              <h2 className="font-heading text-3xl font-semibold text-foreground mb-6">
+                Aucune offre d'emploi ne vous correspond ?
+              </h2>
+              <p className="text-lg text-muted-foreground leading-relaxed mb-4">
+                Déposez votre candidature spontanée via ce lien :
+              </p>
+              <a
+                href="https://odoo.jerouville.be/jobs/apply/candidature-spontanee-employe-255"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-primary hover:underline font-semibold text-lg inline-block mb-6"
+              >
+                Candidature spontanée →
+              </a>
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                Vous avez un problème pour postuler ou des questions sur les offres d'emploi ?{" "}
+                <Link href="/contact">
+                  <a className="text-primary hover:underline font-semibold">Contactez-nous via la page Contact.</a>
+                </Link>
+              </p>
             </CardContent>
           </Card>
         </div>

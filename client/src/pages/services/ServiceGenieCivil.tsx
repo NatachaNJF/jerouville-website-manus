@@ -39,12 +39,11 @@ export default function ServiceGenieCivil() {
       {/* Image Section */}
       <section className="py-16 md:py-20">
         <div className="container">
-          <div className="bg-muted rounded-3xl h-96 md:h-96 flex items-center justify-center text-muted-foreground text-center p-8">
-            <div>
-              <p className="text-lg font-semibold mb-2">Espace pour votre photo</p>
-              <p className="text-sm">Ajoutez une image de vos réalisations</p>
-            </div>
-          </div>
+          <img
+            src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&h=600&fit=crop"
+            alt="Chantier de génie civil - infrastructure"
+            className="w-full h-96 md:h-96 object-cover rounded-3xl"
+          />
         </div>
       </section>
 
@@ -58,7 +57,7 @@ export default function ServiceGenieCivil() {
                 Construire pour les générations futures
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Les grands ouvrages d'art—ponts, viaducs, tunnels, murs de soutènement—sont des défis techniques majeurs qui exigent une expertise rare. Une erreur de conception ou d'exécution peut avoir des conséquences catastrophiques. Nous concevons et réalisons des structures durables, sûres et esthétiques.
+                Les grands ouvrages d'art — ponts, viaducs, tunnels, murs de soutènement — sont des défis techniques majeurs qui exigent une expertise rare. Une erreur de conception ou d'exécution peut avoir des conséquences catastrophiques. Nous concevons et réalisons des structures durables, sûres et esthétiques.
               </p>
             </div>
 

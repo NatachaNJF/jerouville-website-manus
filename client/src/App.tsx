@@ -21,6 +21,7 @@ import Emploi from "./pages/Emploi";
 import Devis from "./pages/Devis";
 import Contact from "./pages/Contact";
 import RGPD from "./pages/RGPD";
+import Realisations from "./pages/Realisations";
 
 function Router() {
   return (
@@ -41,6 +42,7 @@ function Router() {
         <Route path="/emploi" component={Emploi} />
         <Route path="/devis" component={Devis} />
         <Route path="/contact" component={Contact} />
+        <Route path="/realisations" component={Realisations} />
         <Route path="/rgpd" component={RGPD} />
         <Route path="/404" component={NotFound} />
         {/* Final fallback route */}
