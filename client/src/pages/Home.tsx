@@ -109,7 +109,7 @@ export default function Home() {
                     {service.icon ? (
                       <service.icon size={28} className="text-primary" />
                     ) : service.iconImg ? (
-                      <img src={service.iconImg} alt={service.title} className="w-14 h-14 object-contain" />
+                      <img src={service.iconImg} alt={service.title} className="w-24 h-24 object-contain" />
                     ) : null}
                   </div>
                   <h3 className="font-heading text-2xl font-semibold mb-4">{service.title}</h3>
