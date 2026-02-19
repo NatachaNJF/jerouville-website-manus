@@ -1,5 +1,6 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, FileText } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 export default function Contact() {
   return (
@@ -99,6 +100,30 @@ export default function Contact() {
                 referrerPolicy="no-referrer-when-downgrade"
               />
             </div>
+          </div>
+
+          {/* Demande de devis */}
+          <div className="mt-12">
+            <Card className="rounded-3xl bg-gradient-to-br from-primary/10 to-accent/20 border-primary/20">
+              <CardContent className="p-12 md:p-16 flex flex-col md:flex-row items-center gap-8">
+                <div className="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center flex-shrink-0">
+                  <FileText size={32} className="text-primary" />
+                </div>
+                <div className="flex-1">
+                  <h2 className="font-heading text-3xl font-semibold text-foreground mb-3">
+                    Demande de devis
+                  </h2>
+                  <p className="text-lg text-muted-foreground leading-relaxed">
+                    Vous êtes un particulier et souhaitez obtenir un devis pour vos travaux d'aménagement ? Remplissez notre formulaire en ligne et nous vous répondrons au plus vite.
+                  </p>
+                </div>
+                <a href="https://jerouville.odoo.com/form-b2c" target="_blank" rel="noopener noreferrer">
+                  <Button size="lg" className="rounded-xl whitespace-nowrap">
+                    Demander un devis
+                  </Button>
+                </a>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
