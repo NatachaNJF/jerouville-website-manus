@@ -58,10 +58,10 @@ export default function Header() {
             })}
           </nav>
 
-          {/* Contact Button Desktop */}
+          {/* Contact et devis Button Desktop */}
           <div className="hidden md:block">
             <Link href="/contact">
-              <Button className="rounded-lg text-sm">Nous contacter</Button>
+              <Button className="rounded-lg text-sm">Contact et devis</Button>
             </Link>
           </div>
 
@@ -98,7 +98,7 @@ export default function Header() {
             <div className="pt-2">
               <Link href="/contact">
                 <Button className="w-full rounded-lg" onClick={() => setMobileMenuOpen(false)}>
-                  Nous contacter
+                  Contact et devis
                 </Button>
               </Link>
             </div>
