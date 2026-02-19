@@ -82,11 +82,11 @@ export default function Emploi() {
               </p>
               <ul className="space-y-3">
                 {[
-                  "Travail en extérieur, quelles que soient les conditions météorologiques",
-                  "Travail physique nécessitant une bonne condition générale",
-                  "Prestations possibles le week-end selon les chantiers",
-                  "Prestations possibles de nuit selon les projets",
-                  "Prestations possibles les jours fériés en fonction des plannings",
+                  "travail en extérieur, quelles que soient les conditions météorologiques",
+                  "travail physique nécessitant une bonne condition générale",
+                  "prestations possibles le week-end selon les chantiers",
+                  "prestations possibles de nuit selon les projets",
+                  "prestations possibles les jours fériés en fonction des plannings",
                 ].map((item, i) => (
                   <li key={i} className="flex items-start gap-4">
                     <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
