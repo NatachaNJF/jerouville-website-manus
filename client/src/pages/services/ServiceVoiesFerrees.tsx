@@ -8,7 +8,9 @@ Design: Minimalisme Organique Scandinave
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, ArrowLeft, Train } from "lucide-react";
+import { ArrowRight, ArrowLeft } from "lucide-react";
+
+const RAILWAY_ICON_URL = "https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/ArUvCIPjpQbvzcKH.png";
 
 export default function ServiceVoiesFerrees() {
   return (
@@ -24,7 +26,7 @@ export default function ServiceVoiesFerrees() {
           </Link>
           <div className="w-full">
             <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
-              <Train size={28} className="text-primary" />
+              <img src={RAILWAY_ICON_URL} alt="Voies ferrées" className="w-8 h-8 object-contain" />
             </div>
             <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
               Construction et entretien de voies ferrées

@@ -8,7 +8,9 @@ Design: Minimalisme Organique Scandinave
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, Hammer, Droplet, Train, Cable, Leaf } from "lucide-react";
+import { ArrowRight, Hammer, Droplet, Cable, Leaf } from "lucide-react";
+
+const RAILWAY_ICON_URL = "https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/ArUvCIPjpQbvzcKH.png";
 
 export default function Home() {
   const services = [
@@ -23,7 +25,8 @@ export default function Home() {
       description: "Pose et maintenance de réseaux de distribution d'eau potable avec expertise technique et respect des normes.",
     },
     {
-      icon: Train,
+      icon: null,
+      iconImg: RAILWAY_ICON_URL,
       title: "Voies ferrées",
       description: "Construction et entretien d'infrastructures ferroviaires avec équipements spécialisés et équipes qualifiées.",
     },
@@ -101,7 +104,11 @@ export default function Home() {
               >
                 <CardContent className="p-8">
                   <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
-                    <service.icon size={28} className="text-primary" />
+                    {service.icon ? (
+                      <service.icon size={28} className="text-primary" />
+                    ) : service.iconImg ? (
+                      <img src={service.iconImg} alt={service.title} className="w-8 h-8 object-contain" />
+                    ) : null}
                   </div>
                   <h3 className="font-heading text-2xl font-semibold mb-4">{service.title}</h3>
                   <p className="text-muted-foreground leading-relaxed">{service.description}</p>

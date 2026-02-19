@@ -8,7 +8,9 @@ Design: Minimalisme Organique Scandinave
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, Hammer, Droplet, Train, Cable, Wrench, Zap, Building2 } from "lucide-react";
+import { ArrowRight, Hammer, Droplet, Cable, Wrench, Zap, Building2 } from "lucide-react";
+
+const RAILWAY_ICON_URL = "https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/ArUvCIPjpQbvzcKH.png";
 
 export default function Services() {
   const services = [
@@ -37,7 +39,8 @@ export default function Services() {
       link: "/services/voiries",
     },
     {
-      icon: Train,
+      icon: null,
+      iconImg: RAILWAY_ICON_URL,
       title: "Construction et entretien de voies ferrées",
       description: "Travaux ferroviaires conformes aux standards Infrabel.",
       link: "/services/voies-ferrees",
@@ -81,7 +84,11 @@ export default function Services() {
                 <Card className="h-full hover:shadow-lg transition-shadow cursor-pointer animate-in fade-in slide-in-from-bottom-4" style={{ animationDelay: `${index * 100}ms` }}>
                   <CardContent className="p-8">
                     <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
-                      <service.icon size={28} className="text-primary" />
+                      {service.icon ? (
+                        <service.icon size={28} className="text-primary" />
+                      ) : service.iconImg ? (
+                        <img src={service.iconImg} alt={service.title} className="w-8 h-8 object-contain" />
+                      ) : null}
                     </div>
                     <h3 className="font-heading text-xl font-semibold text-foreground mb-3">
                       {service.title}
