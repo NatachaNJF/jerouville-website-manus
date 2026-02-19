@@ -34,7 +34,7 @@ export default function PerformanceCO2() {
               },
               {
                 icon: TrendingUp,
-                title: "suivi et amélioration",
+                title: "Suivi et amélioration",
                 description: "suivi régulier de nos performances environnementales et amélioration continue",
               },
               {
