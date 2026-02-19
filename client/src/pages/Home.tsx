@@ -41,7 +41,7 @@ export default function Home() {
         {/* Background Image with Overlay */}
         <div className="absolute inset-0 z-0">
           <img
-            src="https://private-us-east-1.manuscdn.com/sessionFile/ltJtUvczcY3Wqb4KhxLfLX/sandbox/47e40Jym9jyiSwfCwKitGu-img-1_1770473001000_na1fn_amVyb3V2aWxsZS1oZXJv.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbHRKdFV2Y3pjWTNXcWI0S2h4TGZMWC9zYW5kYm94LzQ3ZTQwSnltOWp5aVN3ZkN3S2l0R3UtaW1nLTFfMTc3MDQ3MzAwMTAwMF9uYTFmbl9hbVZ5YjNWMmFXeHNaUzFvWlhKdi5wbmc~eC1vc3MtcHJvY2Vzcz1pbWFnZS9yZXNpemUsd18xOTIwLGhfMTkyMC9mb3JtYXQsd2VicC9xdWFsaXR5LHFfODAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=oQSBcEugQpD9zCP1lsy5Y5RdP5FwA26vAwAyaRgEKtYYD8VYhLvmIwFPPfYBn~3Y6H6w78Vq6n8MhjHKecpNDVqTIC0xilhptysBdfSnLvPtI-vTsWaxSLF3KDerhy95aXWDdul9c6XwJ5V~0N84VpblxlfI-MRJuE-tU5~CQGdBXzM70lFsb1wv8lSs8q2oEvEy-A27-n8xSyYMxqfpuBHwgcLYXqIyVVGii8C7g9J5EU7DR3sgsuLtMGy32kmSfqC3GMv6coIpFZWs~RGFlE1gOKkIMpF6n~4sHB7ookB3885digmBw9mdMZX1gZ3Wg9rUl~HuvlDx-EdIWePuPw__"
+            src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/YudJWVShPJaAxCPC.jpg"
             alt="Construction site aerial view"
             className="w-full h-full object-cover"
           />
