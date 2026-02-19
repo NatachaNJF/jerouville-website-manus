@@ -11,11 +11,13 @@ import { Card, CardContent } from "@/components/ui/card";
 import { ArrowRight, Hammer, Droplet, Cable, Wrench, Zap, Building2 } from "lucide-react";
 
 const RAILWAY_ICON_URL = "https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/ArUvCIPjpQbvzcKH.png";
+const SEWER_ICON_URL = "https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/lVdhPfFwVKtsOuNq.png";
 
 export default function Services() {
   const services = [
     {
-      icon: Hammer,
+      icon: null,
+      iconImg: SEWER_ICON_URL,
       title: "Pose d'égouts et de collecteurs",
       description: "Installation professionnelle de systèmes d'évacuation et de collecte des eaux usées.",
       link: "/services/egouts",
