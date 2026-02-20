@@ -39,12 +39,11 @@ export default function ServiceVoiries() {
       {/* Image Section */}
       <section className="py-16 md:py-20">
         <div className="container">
-          <div className="bg-muted rounded-3xl h-96 md:h-96 flex items-center justify-center text-muted-foreground text-center p-8">
-            <div>
-              <p className="text-lg font-semibold mb-2">Espace pour votre photo</p>
-              <p className="text-sm">Ajoutez une image de vos réalisations</p>
-            </div>
-          </div>
+          <img
+            src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/qhuKmhPLtqZZJblI.jpg"
+            alt="Engins Jeréouville sur chantier résidentiel"
+            className="w-full rounded-3xl object-cover h-96 md:h-96"
+          />
         </div>
       </section>
 
@@ -110,6 +109,30 @@ export default function ServiceVoiries() {
                   <span className="text-lg text-muted-foreground">Maintenance préventive et réparations d'urgence</span>
                 </li>
               </ul>
+            </div>
+
+            {/* Gallery */}
+            <div>
+              <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
+                Nos réalisations
+              </h2>
+              <div className="grid md:grid-cols-2 gap-6">
+                <img
+                  src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/xEwLXUrBCzxxwVtL.jpg"
+                  alt="Excavatrice Hitachi et camion en action"
+                  className="w-full rounded-2xl object-cover h-64"
+                />
+                <img
+                  src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/GffnwRTfRJOJvEoD.jpg"
+                  alt="Equipe construisant un muret"
+                  className="w-full rounded-2xl object-cover h-64"
+                />
+                <img
+                  src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/noClpiiwmTkBLrfq.jpg"
+                  alt="Détail du muret en pierre"
+                  className="w-full rounded-2xl object-cover h-64"
+                />
+              </div>
             </div>
 
             {/* CTA */}
