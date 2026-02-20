@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, Leaf, TrendingDown, TrendingUp, Target, Zap, Users } from "lucide-react";
+import { ArrowRight, Leaf, TrendingDown, TrendingUp, Target, Zap, Users, BarChart3 } from "lucide-react";
 
 export default function PerformanceCO2() {
   return (
@@ -17,7 +17,7 @@ export default function PerformanceCO2() {
               Notre échelle de performance CO2
             </h1>
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-full">
-              Jérouville SA s'engage dans une démarche de réduction de son empreinte carbone.
+              Jérouville SA s'engage dans une démarche de réduction de son empreinte carbone. En cours de certification échelon 2.
             </p>
           </div>
         </div>
@@ -62,12 +62,117 @@ export default function PerformanceCO2() {
               </h2>
               <div className="space-y-6 text-lg text-foreground leading-relaxed">
                 <p>
-                  Nous sommes actuellement en cours d'obtention de notre échelle de performance CO2. Cette certification témoigne de notre engagement concret pour réduire notre empreinte environnementale et contribuer à un avenir plus durable.
+                  Nous sommes actuellement en cours de certification pour l'Échelon 2 de l'Échelle de Performance CO2. Cet échelon valide non seulement nos efforts pour réduire nos propres émissions (scopes 1 et 2), mais aussi notre engagement à collaborer avec nos partenaires pour réduire l'empreinte carbone de l'ensemble de notre chaîne de valeur (scope 3).
                 </p>
                 <p>
-                  Cette démarche s'inscrit dans notre vision d'une entreprise de construction responsable, capable de concilier excellence technique et respect de l'environnement. Nous travaillons à identifier et mettre en place les actions nécessaires pour minimiser notre impact carbone.
+                  Notre audit de certification est prévu pour juin 2026. Cette démarche s'inscrit dans notre vision d'une entreprise de construction responsable, capable de concilier excellence technique et respect de l'environnement.
                 </p>
               </div>
+            </CardContent>
+          </Card>
+
+          <Card className="rounded-3xl bg-gradient-to-br from-accent/10 to-primary/5 border-accent/20 mb-16">
+            <CardContent className="p-12 md:p-16">
+              <h2 className="font-heading text-4xl font-semibold text-foreground mb-8">
+                Réduction d'émissions
+              </h2>
+              <div className="space-y-8 text-lg text-foreground leading-relaxed">
+                <p>
+                  Notre politique en matière d'énergie et de CO2 est au cœur de notre stratégie d'entreprise. Elle repose sur quatre principes fondamentaux qui guident l'ensemble de nos actions et décisions.
+                </p>
+                
+                <div className="space-y-6">
+                  <div>
+                    <h3 className="font-heading text-2xl font-semibold text-foreground mb-3">Mesurer</h3>
+                    <p className="text-muted-foreground">
+                      Mesurer constitue notre première priorité. Nous nous attachons à connaître précisément notre empreinte carbone pour identifier les postes d'émissions les plus importants. Cette connaissance approfondie nous permet d'orienter nos efforts là où ils auront le plus d'impact.
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="font-heading text-2xl font-semibold text-foreground mb-3">Réduire</h3>
+                    <p className="text-muted-foreground">
+                      Réduire est notre engagement central. Nous mettons en œuvre des actions concrètes pour diminuer nos émissions de manière continue, en fixant des objectifs ambitieux mais réalistes, et en mobilisant l'ensemble de nos équipes autour de cet enjeu.
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="font-heading text-2xl font-semibold text-foreground mb-3">Collaborer</h3>
+                    <p className="text-muted-foreground">
+                      Collaborer reflète notre conviction que la transition écologique est un effort collectif. Nous travaillons en partenariat avec nos fournisseurs, sous-traitants et clients pour amplifier notre impact et créer une dynamique positive dans l'ensemble de notre secteur.
+                    </p>
+                  </div>
+
+                  <div>
+                    <h3 className="font-heading text-2xl font-semibold text-foreground mb-3">Communiquer</h3>
+                    <p className="text-muted-foreground">
+                      Communiquer traduit notre volonté de transparence totale. Nous nous engageons à partager nos objectifs, nos actions et nos résultats avec l'ensemble de nos parties prenantes, dans un esprit d'amélioration continue et de dialogue constructif.
+                    </p>
+                  </div>
+                </div>
+
+                <p className="font-semibold text-primary text-lg">
+                  Notre objectif principal est de réduire nos émissions de CO2 (scopes 1 et 2) de 10% d'ici 2030, par rapport à notre année de référence 2023.
+                </p>
+              </div>
+            </CardContent>
+          </Card>
+
+          <Card className="rounded-3xl mb-16">
+            <CardContent className="p-12 md:p-16">
+              <div className="flex items-center gap-3 mb-8">
+                <BarChart3 size={32} className="text-primary" />
+                <h2 className="font-heading text-4xl font-semibold text-foreground">
+                  Notre Empreinte Carbone - Année de Référence 2023
+                </h2>
+              </div>
+              
+              <p className="text-lg text-muted-foreground leading-relaxed mb-8">
+                Le calcul de notre empreinte carbone a été réalisé conformément au protocole GHG (Greenhouse Gas Protocol). Pour l'année 2023, nos émissions se répartissent comme suit :
+              </p>
+
+              <div className="overflow-x-auto mb-8">
+                <table className="w-full text-lg">
+                  <thead>
+                    <tr className="border-b-2 border-primary/20">
+                      <th className="text-left py-4 px-4 font-semibold text-foreground">Scope</th>
+                      <th className="text-left py-4 px-4 font-semibold text-foreground">Description</th>
+                      <th className="text-right py-4 px-4 font-semibold text-foreground">Émissions (tCO2e)</th>
+                      <th className="text-right py-4 px-4 font-semibold text-foreground">Pourcentage</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr className="border-b border-primary/10 hover:bg-primary/5">
+                      <td className="py-4 px-4 text-foreground font-medium">Scope 1</td>
+                      <td className="py-4 px-4 text-muted-foreground">Émissions directes : consommation de carburant de nos engins de chantier, de notre flotte de véhicules et consommation de gaz de nos bâtiments.</td>
+                      <td className="py-4 px-4 text-right text-foreground font-medium">3 097</td>
+                      <td className="py-4 px-4 text-right text-foreground font-medium">35,7%</td>
+                    </tr>
+                    <tr className="border-b border-primary/10 hover:bg-primary/5">
+                      <td className="py-4 px-4 text-foreground font-medium">Scope 2</td>
+                      <td className="py-4 px-4 text-muted-foreground">Émissions indirectes : consommation d'électricité de nos bureaux et ateliers.</td>
+                      <td className="py-4 px-4 text-right text-foreground font-medium">24</td>
+                      <td className="py-4 px-4 text-right text-foreground font-medium">0,3%</td>
+                    </tr>
+                    <tr className="border-b border-primary/10 hover:bg-primary/5">
+                      <td className="py-4 px-4 text-foreground font-medium">Scope 3</td>
+                      <td className="py-4 px-4 text-muted-foreground">Autres émissions indirectes : achats de matériaux, transport, déplacements des employés, etc.</td>
+                      <td className="py-4 px-4 text-right text-foreground font-medium">5 548</td>
+                      <td className="py-4 px-4 text-right text-foreground font-medium">64,0%</td>
+                    </tr>
+                    <tr className="bg-primary/10">
+                      <td className="py-4 px-4 text-foreground font-semibold">Total</td>
+                      <td className="py-4 px-4"></td>
+                      <td className="py-4 px-4 text-right text-foreground font-semibold">8 669</td>
+                      <td className="py-4 px-4 text-right text-foreground font-semibold">100%</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                L'analyse de notre empreinte révèle que nos émissions de Scope 3, principalement liées aux achats de matériaux, constituent notre principal levier d'action (64%), suivies par les émissions de Scope 1 liées à l'utilisation de nos engins de chantier (35,7%). Le Scope 2 représente une part minime de nos émissions (0,3%), ce qui témoigne déjà d'une consommation électrique relativement maîtrisée.
+              </p>
             </CardContent>
           </Card>
 
