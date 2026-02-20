@@ -176,6 +176,117 @@ export default function PerformanceCO2() {
             </CardContent>
           </Card>
 
+          <Card className="rounded-3xl mb-16">
+            <CardContent className="p-12 md:p-16">
+              <h2 className="font-heading text-4xl font-semibold text-foreground mb-8">
+                Nos Progrès et Notre Plan d'Action
+              </h2>
+              <div className="space-y-8 text-lg text-foreground leading-relaxed">
+                <p>
+                  Nous suivons nos émissions de près et nous nous engageons à mettre à jour notre bilan carbone chaque année. Notre engagement se traduit par un plan d'action concret, qui est le pilier de notre démarche. Il comprend des initiatives structurées autour de quatre axes principaux.
+                </p>
+
+                <div className="grid md:grid-cols-2 gap-8">
+                  {/* Flotte et Engins */}
+                  <div className="bg-accent/10 rounded-2xl p-8">
+                    <div className="flex items-center gap-3 mb-6">
+                      <span className="text-3xl">🚗</span>
+                      <h3 className="font-heading text-2xl font-semibold text-foreground">Flotte et Engins</h3>
+                    </div>
+                    <ul className="space-y-3 text-muted-foreground">
+                      <li className="flex items-start gap-3">
+                        <span className="text-primary font-bold mt-1">•</span>
+                        <span>Formation à l'éco-conduite</span>
+                      </li>
+                      <li className="flex items-start gap-3">
+                        <span className="text-primary font-bold mt-1">•</span>
+                        <span>Suivi des consommations par véhicule</span>
+                      </li>
+                      <li className="flex items-start gap-3">
+                        <span className="text-primary font-bold mt-1">•</span>
+                        <span>Renouvellement progressif vers des voitures électriques</span>
+                      </li>
+                    </ul>
+                  </div>
+
+                  {/* Bâtiments et Ateliers */}
+                  <div className="bg-accent/10 rounded-2xl p-8">
+                    <div className="flex items-center gap-3 mb-6">
+                      <span className="text-3xl">🏢</span>
+                      <h3 className="font-heading text-2xl font-semibold text-foreground">Bâtiments et Ateliers</h3>
+                    </div>
+                    <ul className="space-y-3 text-muted-foreground">
+                      <li className="flex items-start gap-3">
+                        <span className="text-primary font-bold mt-1">•</span>
+                        <span>Optimisation de la régulation du chauffage avec des vannes thermostatiques connectées</span>
+                      </li>
+                      <li className="flex items-start gap-3">
+                        <span className="text-primary font-bold mt-1">•</span>
+                        <span>Remplacement progressif par éclairage LED</span>
+                      </li>
+                      <li className="flex items-start gap-3">
+                        <span className="text-primary font-bold mt-1">•</span>
+                        <span>Mise en place de batteries</span>
+                      </li>
+                    </ul>
+                  </div>
+
+                  {/* Achats et Scope 3 */}
+                  <div className="bg-accent/10 rounded-2xl p-8">
+                    <div className="flex items-center gap-3 mb-6">
+                      <span className="text-3xl">🤝</span>
+                      <h3 className="font-heading text-2xl font-semibold text-foreground">Achats et Scope 3</h3>
+                    </div>
+                    <ul className="space-y-3 text-muted-foreground">
+                      <li className="flex items-start gap-3">
+                        <span className="text-primary font-bold mt-1">•</span>
+                        <span>Analyse de notre chaîne de valeur</span>
+                      </li>
+                      <li className="flex items-start gap-3">
+                        <span className="text-primary font-bold mt-1">•</span>
+                        <span>Dialogue avec nos fournisseurs stratégiques</span>
+                      </li>
+                      <li className="flex items-start gap-3">
+                        <span className="text-primary font-bold mt-1">•</span>
+                        <span>Intégration de critères CO2 dans nos achats</span>
+                      </li>
+                      <li className="flex items-start gap-3">
+                        <span className="text-primary font-bold mt-1">•</span>
+                        <span>Collaboration sur des projets pilotes bas carbone</span>
+                      </li>
+                    </ul>
+                  </div>
+
+                  {/* Sensibilisation */}
+                  <div className="bg-accent/10 rounded-2xl p-8">
+                    <div className="flex items-center gap-3 mb-6">
+                      <span className="text-3xl">👥</span>
+                      <h3 className="font-heading text-2xl font-semibold text-foreground">Sensibilisation</h3>
+                    </div>
+                    <ul className="space-y-3 text-muted-foreground">
+                      <li className="flex items-start gap-3">
+                        <span className="text-primary font-bold mt-1">•</span>
+                        <span>Communication interne régulière</span>
+                      </li>
+                      <li className="flex items-start gap-3">
+                        <span className="text-primary font-bold mt-1">•</span>
+                        <span>Formation des équipes aux bonnes pratiques</span>
+                      </li>
+                      <li className="flex items-start gap-3">
+                        <span className="text-primary font-bold mt-1">•</span>
+                        <span>Implication des collaborateurs dans la démarche</span>
+                      </li>
+                      <li className="flex items-start gap-3">
+                        <span className="text-primary font-bold mt-1">•</span>
+                        <span>Partage des résultats et progrès dans différents groupes de travail</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+
           <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
             <div>
               <h2 className="font-heading text-4xl font-semibold text-foreground mb-8">
