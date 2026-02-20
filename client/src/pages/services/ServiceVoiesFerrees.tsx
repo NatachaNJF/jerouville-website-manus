@@ -97,10 +97,6 @@ export default function ServiceVoiesFerrees() {
               </h2>
               <div className="space-y-6">
                 <div>
-                  <h3 className="font-semibold text-lg text-foreground mb-2">Précision millimétrique</h3>
-                  <p className="text-muted-foreground">Les rails doivent être posés avec une précision extrême pour assurer la sécurité et le confort des passagers. Nous utilisons des équipements de mesure de haute précision.</p>
-                </div>
-                <div>
                   <h3 className="font-semibold text-lg text-foreground mb-2">Conformité Infrabel</h3>
                   <p className="text-muted-foreground">Nos équipes sont certifiées et nos méthodes validées par Infrabel, l'opérateur ferroviaire belge. Chaque intervention respecte les protocoles de sécurité stricts.</p>
                 </div>
@@ -123,11 +119,23 @@ export default function ServiceVoiesFerrees() {
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Mise en place de ballast et géotextile</span>
+                  <span className="text-lg text-muted-foreground">Réalisation de quais</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Renouvellement de voies existantes</span>
+                  <span className="text-lg text-muted-foreground">Renouvellement de voies existantes et d'aiguillages</span>
+                </li>
+                <li className="flex gap-4">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <span className="text-lg text-muted-foreground">Réalisation de systèmes de drainage</span>
+                </li>
+                <li className="flex gap-4">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <span className="text-lg text-muted-foreground">Assainissement de voies</span>
+                </li>
+                <li className="flex gap-4">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <span className="text-lg text-muted-foreground">Accompagnement de train de cribleuse de ballast et de renouvellement de traverses</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>

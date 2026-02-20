@@ -8,7 +8,7 @@ Design: Minimalisme Organique Scandinave
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, ArrowLeft } from "lucide-react";
+import { ArrowRight, ArrowLeft, Droplet } from "lucide-react";
 
 export default function ServiceCanalisations() {
   return (
@@ -24,7 +24,7 @@ export default function ServiceCanalisations() {
           </Link>
           <div className="w-full">
             <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
-              <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/QiJtBBfaiwbkxHYr.png" alt="Canalisations" className="w-8 h-8" />
+              <Droplet size={28} className="text-primary" />
             </div>
             <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
               Pose de canalisations de gaz et d'eau
