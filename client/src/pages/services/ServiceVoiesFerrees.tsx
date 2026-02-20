@@ -209,8 +209,8 @@ export default function ServiceVoiesFerrees() {
             />
             <img
               src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/MxHhdgXzqGzQOjdM.jpg"
-              alt="Chantier voies ferrées 13"
-              className="w-full rounded-2xl object-cover h-64"
+              alt="Chantier voies ferrées 13 - Bourreuse"
+              className="w-full rounded-2xl object-cover h-64 md:col-span-2"
             />
           </div>
         </div>
