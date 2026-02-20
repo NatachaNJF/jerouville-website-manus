@@ -107,6 +107,50 @@ export default function ServiceCables() {
               </ul>
             </div>
 
+            {/* Gallery */}
+            <div>
+              <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
+                Nos réalisations
+              </h2>
+              <div className="grid md:grid-cols-2 gap-6">
+                <img
+                  src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/cUZEgosdOmADkjnR.jpg"
+                  alt="Pose de câbles électriques et eau sous voirie"
+                  className="w-full rounded-2xl object-cover h-64"
+                />
+                <img
+                  src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/MEvSQREjfdkJosra.jpg"
+                  alt="Tranchée avec câble jaune en tunnel"
+                  className="w-full rounded-2xl object-cover h-64"
+                />
+                <img
+                  src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/NkTsoQhtxgFaoxUJ.jpg"
+                  alt="Pose de câbles avec excavatrice"
+                  className="w-full rounded-2xl object-cover h-64"
+                />
+                <img
+                  src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/EuJZYzTRHzBdLfoi.jpg"
+                  alt="Tranchée de câbles avec équipe Jérouville"
+                  className="w-full rounded-2xl object-cover h-64"
+                />
+                <img
+                  src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/fCJkpReNCEAioOHG.jpg"
+                  alt="Excavatrice en tunnel pour pose de câbles"
+                  className="w-full rounded-2xl object-cover h-64"
+                />
+                <img
+                  src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/IwefnaydGGipkKIc.jpg"
+                  alt="Câble jaune dans tunnel avec équipe"
+                  className="w-full rounded-2xl object-cover h-64"
+                />
+                <img
+                  src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/BCyGWjxsNbMCHylU.jpg"
+                  alt="Inspection de tranchée de câbles"
+                  className="w-full rounded-2xl object-cover h-64"
+                />
+              </div>
+            </div>
+
             {/* CTA */}
             <div className="pt-8">
               <Link href="/contact">
