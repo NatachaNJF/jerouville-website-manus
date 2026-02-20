@@ -49,13 +49,84 @@ export default function ServiceVoiesFerrees() {
         </div>
       </section>
 
+      {/* Content Section */}
+      <section className="py-16 md:py-20">
+        <div className="container max-w-3xl">
+          <div className="space-y-12">
+            {/* The Challenge */}
+            <div>
+              <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
+                La mobilité ferroviaire en Wallonie
+              </h2>
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                Les voies ferrées sont les artères du transport de passagers et de marchandises. Une infrastructure ferroviaire défaillante compromet la mobilité régionale et l'économie. Nous travaillons selon les standards Infrabel les plus stricts pour garantir des voies sûres, fiables et performantes.
+              </p>
+            </div>
+
+            {/* Our Expertise */}
+            <div>
+              <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
+                Notre expertise ferroviaire
+              </h2>
+              <div className="space-y-6">
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Conformité Infrabel</h3>
+                  <p className="text-muted-foreground">Nos équipes sont certifiées et nos méthodes validées par Infrabel, l'opérateur ferroviaire belge. Chaque intervention respecte les protocoles de sécurité stricts.</p>
+                </div>
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Continuité de service</h3>
+                  <p className="text-muted-foreground">Nous coordonnons les travaux pour minimiser les interruptions de trafic et respecter les calendriers serrés imposés par l'exploitation ferroviaire.</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Services */}
+            <div>
+              <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
+                Domaines de spécialisation
+              </h2>
+              <ul className="space-y-3">
+                <li className="flex gap-4">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <span className="text-lg text-muted-foreground">Pose de rails et traverses en conformité Infrabel</span>
+                </li>
+                <li className="flex gap-4">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <span className="text-lg text-muted-foreground">Réalisation de quais</span>
+                </li>
+                <li className="flex gap-4">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <span className="text-lg text-muted-foreground">Renouvellement de voies existantes et d'aiguillages</span>
+                </li>
+                <li className="flex gap-4">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <span className="text-lg text-muted-foreground">Réalisation de systèmes de drainage</span>
+                </li>
+                <li className="flex gap-4">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <span className="text-lg text-muted-foreground">Assainissement de voies</span>
+                </li>
+                <li className="flex gap-4">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <span className="text-lg text-muted-foreground">Accompagnement de train de cribleuse de ballast et de renouvellement de traverses</span>
+                </li>
+                <li className="flex gap-4">
+                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
+                  <span className="text-lg text-muted-foreground">Maintenance préventive et interventions d'urgence</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Gallery - Nos réalisations */}
-      <section className="py-16 md:py-20 bg-muted/30">
-        <div className="container">
+      <section className="py-16 md:py-20">
+        <div className="container max-w-3xl">
           <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-8">
             Nos réalisations
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <img
               src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/yLVHwooXXIRsAREv.jpg"
               alt="Kinkempois - détail chantier"
@@ -145,84 +216,15 @@ export default function ServiceVoiesFerrees() {
         </div>
       </section>
 
-      {/* Content Section */}
+      {/* CTA Section */}
       <section className="py-16 md:py-20">
         <div className="container max-w-3xl">
-          <div className="space-y-12">
-            {/* The Challenge */}
-            <div>
-              <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
-                La mobilité ferroviaire en Wallonie
-              </h2>
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                Les voies ferrées sont les artères du transport de passagers et de marchandises. Une infrastructure ferroviaire défaillante compromet la mobilité régionale et l'économie. Nous travaillons selon les standards Infrabel les plus stricts pour garantir des voies sûres, fiables et performantes.
-              </p>
-            </div>
-
-            {/* Our Expertise */}
-            <div>
-              <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
-                Notre expertise ferroviaire
-              </h2>
-              <div className="space-y-6">
-                <div>
-                  <h3 className="font-semibold text-lg text-foreground mb-2">Conformité Infrabel</h3>
-                  <p className="text-muted-foreground">Nos équipes sont certifiées et nos méthodes validées par Infrabel, l'opérateur ferroviaire belge. Chaque intervention respecte les protocoles de sécurité stricts.</p>
-                </div>
-                <div>
-                  <h3 className="font-semibold text-lg text-foreground mb-2">Continuité de service</h3>
-                  <p className="text-muted-foreground">Nous coordonnons les travaux pour minimiser les interruptions de trafic et respecter les calendriers serrés imposés par l'exploitation ferroviaire.</p>
-                </div>
-              </div>
-            </div>
-
-            {/* Services */}
-            <div>
-              <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
-                Domaines de spécialisation
-              </h2>
-              <ul className="space-y-3">
-                <li className="flex gap-4">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Pose de rails et traverses en conformité Infrabel</span>
-                </li>
-                <li className="flex gap-4">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Réalisation de quais</span>
-                </li>
-                <li className="flex gap-4">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Renouvellement de voies existantes et d'aiguillages</span>
-                </li>
-                <li className="flex gap-4">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Réalisation de systèmes de drainage</span>
-                </li>
-                <li className="flex gap-4">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Assainissement de voies</span>
-                </li>
-                <li className="flex gap-4">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Accompagnement de train de cribleuse de ballast et de renouvellement de traverses</span>
-                </li>
-                <li className="flex gap-4">
-                  <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Maintenance préventive et interventions d'urgence</span>
-                </li>
-              </ul>
-            </div>
-
-            {/* CTA */}
-            <div className="pt-8">
-              <Link href="/contact">
-                <Button size="lg" className="rounded-xl group">
-                  Nous contacter pour un projet
-                  <ArrowRight size={18} className="ml-2 transition-transform group-hover:translate-x-1" />
-                </Button>
-              </Link>
-            </div>
-          </div>
+          <Link href="/contact">
+            <Button size="lg" className="rounded-xl group">
+              Nous contacter pour un projet
+              <ArrowRight size={18} className="ml-2 transition-transform group-hover:translate-x-1" />
+            </Button>
+          </Link>
         </div>
       </section>
     </div>
