@@ -80,6 +80,10 @@ export default function ServiceVoiries() {
                   <h3 className="font-semibold text-lg text-foreground mb-2">Contrôle rigoureux</h3>
                   <p className="text-muted-foreground">Chaque étape est contrôlée : compactage, épaisseurs, alignements. Aucun détail n'est laissé au hasard.</p>
                 </div>
+                <div>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Durabilité</h3>
+                  <p className="text-muted-foreground">Nous portons une attention particulière au tri des déchets, à leurs analyses et leurs évacuations dans le respect de la législation.</p>
+                </div>
               </div>
             </div>
 
