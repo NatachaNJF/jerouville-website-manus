@@ -38,39 +38,108 @@ export default function ServiceVoiesFerrees() {
         </div>
       </section>
 
-      {/* Image Section */}
+      {/* Image Section - Hero */}
       <section className="py-16 md:py-20">
         <div className="container">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <img
+            src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/JUbFLKWKlvwBUkHI.jpg"
+            alt="Chantier Kinkempois - voies ferrées"
+            className="w-full rounded-3xl object-cover h-96 md:h-96"
+          />
+        </div>
+      </section>
+
+      {/* Gallery - Nos réalisations */}
+      <section className="py-16 md:py-20 bg-muted/30">
+        <div className="container">
+          <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-8">
+            Nos réalisations
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             <img
-              src="/voies2.jpg"
-              alt="Construction voies ferrées 1"
-              className="w-full rounded-3xl object-cover h-80"
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/yLVHwooXXIRsAREv.jpg"
+              alt="Kinkempois - détail chantier"
+              className="w-full rounded-2xl object-cover h-64"
             />
             <img
-              src="/voies3.jpg"
-              alt="Construction voies ferrées 2"
-              className="w-full rounded-3xl object-cover h-80"
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/obWoskFIYowJhQBs.jpg"
+              alt="Lustin - voies ferrées"
+              className="w-full rounded-2xl object-cover h-64"
             />
             <img
-              src="/voies4.jpg"
-              alt="Construction voies ferrées 3"
-              className="w-full rounded-3xl object-cover h-80"
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/HEkMaMGjlCzyWvXt.jpeg"
+              alt="Straimont - construction voies"
+              className="w-full rounded-2xl object-cover h-64"
             />
             <img
-              src="/voies5.jpg"
-              alt="Construction voies ferrées 4"
-              className="w-full rounded-3xl object-cover h-80"
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/vuuRyViYewSVWjoB.jpg"
+              alt="Chantier voies ferrées 1"
+              className="w-full rounded-2xl object-cover h-64"
             />
             <img
-              src="/voies6.jpg"
-              alt="Construction voies ferrées 5"
-              className="w-full rounded-3xl object-cover h-80"
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/saSVuYmYLIgmJaHd.jpg"
+              alt="Chantier voies ferrées 2"
+              className="w-full rounded-2xl object-cover h-64"
             />
             <img
-              src="/posedevoie.jpg"
-              alt="Pose de voie ferrée"
-              className="w-full rounded-3xl object-cover h-80"
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/SOkNQnAuEFGQPDyz.jpg"
+              alt="Chantier voies ferrées 3"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/RSdtuSxBwGFLHIwe.jpg"
+              alt="Chantier voies ferrées 4"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/CZpMLBATdIxlTopZ.jpg"
+              alt="Chantier voies ferrées 5"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/BwzqvFhnHwixYEvC.jpg"
+              alt="Chantier voies ferrées 6"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/AKdfqeFGWDEbqzem.jpg"
+              alt="Chantier voies ferrées 7"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/odSFydxFwEGXylAY.jpg"
+              alt="Coo - voies ferrées"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/zKWoJobhJKohdUIb.jpg"
+              alt="Chantier voies ferrées 8"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/FctkrjYupGifWysg.jpg"
+              alt="Chantier voies ferrées 9"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/uLMZgKRgCasXPtlx.jpg"
+              alt="Chantier voies ferrées 10"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/dSZBTCdttNouYThp.jpg"
+              alt="Chantier voies ferrées 11"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/gCgjlMJGgMztPJPI.jpg"
+              alt="Chantier voies ferrées 12"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/MxHhdgXzqGzQOjdM.jpg"
+              alt="Chantier voies ferrées 13"
+              className="w-full rounded-2xl object-cover h-64"
             />
           </div>
         </div>
