@@ -40,9 +40,9 @@ export default function ServiceCanalisations() {
       <section className="py-16 md:py-20">
         <div className="container">
           <img
-            src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/EXrKMOCyZULrECbu.jpg"
+            src="/eau.jpg"
             alt="Pose de canalisations d'eau"
-            className="w-full rounded-3xl object-cover h-96 md:h-96"
+            className="w-full rounded-3xl object-contain h-auto max-h-96"
           />
         </div>
       </section>
@@ -105,30 +105,6 @@ export default function ServiceCanalisations() {
                   <span className="text-lg text-muted-foreground">Maintenance préventive et réparation d'urgence</span>
                 </li>
               </ul>
-            </div>
-
-            {/* Gallery */}
-            <div>
-              <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
-                Nos réalisations
-              </h2>
-              <div className="grid md:grid-cols-2 gap-6">
-                <img
-                  src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/kSlpNyRqtVlXGAjJ.jpg"
-                  alt="Détail du tuyau bleu avec raccord"
-                  className="w-full rounded-2xl object-cover h-64"
-                />
-                <img
-                  src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/QDpYnaRPcuqBPdts.jpg"
-                  alt="Chambre de visite avec équipements bleus"
-                  className="w-full rounded-2xl object-cover h-64"
-                />
-                <img
-                  src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/iklLKAeJTviYmqWg.jpg"
-                  alt="Chantier en rue avec engins Jérouville"
-                  className="w-full rounded-2xl object-cover h-64"
-                />
-              </div>
             </div>
 
             {/* CTA */}
