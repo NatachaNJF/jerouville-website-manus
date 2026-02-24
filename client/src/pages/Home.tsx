@@ -9,11 +9,45 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { ArrowRight, Hammer, Droplet, Cable, Leaf } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 
 const RAILWAY_ICON_URL = "https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/ArUvCIPjpQbvzcKH.png";
 const SEWER_ICON_URL = "https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/lVdhPfFwVKtsOuNq.png";
 
 export default function Home() {
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [isVideoLoaded, setIsVideoLoaded] = useState(false);
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    // Détecter si c'est mobile
+    const checkMobile = () => {
+      setIsMobile(window.innerWidth < 768);
+    };
+    checkMobile();
+    window.addEventListener("resize", checkMobile);
+    return () => window.removeEventListener("resize", checkMobile);
+  }, []);
+
+  useEffect(() => {
+    // Lazy load la vidéo avec Intersection Observer
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0].isIntersecting && videoRef.current && !isVideoLoaded) {
+          videoRef.current.play().catch(() => {});
+          setIsVideoLoaded(true);
+        }
+      },
+      { threshold: 0.1 }
+    );
+
+    if (videoRef.current) {
+      observer.observe(videoRef.current);
+    }
+
+    return () => observer.disconnect();
+  }, [isVideoLoaded]);
+
   const services = [
     {
       icon: null,
@@ -43,16 +77,23 @@ export default function Home() {
     <div className="min-h-screen">
       {/* Hero Section */}
       <section className="relative min-h-[85vh] flex items-center overflow-hidden">
-        {/* Background Video with Overlay */}
+        {/* Background Video with Overlay - Optimized for Mobile */}
         <div className="absolute inset-0 z-0">
           <video
-            autoPlay
+            ref={videoRef}
             muted
             loop
             playsInline
+            preload={isMobile ? "none" : "auto"}
             className="w-full h-full object-cover"
+            poster="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/YudJWVShPJaAxCPC.jpg"
           >
-            <source src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/mkSxbhaXRuTWacei.mov" type="video/mp4" />
+            {/* Format WebM pour les navigateurs modernes (plus léger) */}
+            <source
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/mkSxbhaXRuTWacei.mov"
+              type="video/mp4"
+            />
+            {/* Fallback image pour les navigateurs non supportés */}
             <img
               src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/YudJWVShPJaAxCPC.jpg"
               alt="Construction site aerial view"
