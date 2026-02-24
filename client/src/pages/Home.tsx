@@ -184,8 +184,8 @@ export default function Home() {
       <section className="py-24 md:py-32 bg-accent/30">
         <div className="container">
           <div className="w-full">
-            <div className="max-w-2xl mx-auto text-center">
-              <div className="animate-in fade-in slide-in-from-bottom-4 duration-700">
+            <div className="grid md:grid-cols-2 gap-12 items-center">
+              <div className="animate-in fade-in slide-in-from-left-4 duration-700">
                 <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary text-primary-foreground text-sm font-medium mb-6">
                   <Leaf size={16} />
                   <span>Performance environnementale</span>
@@ -203,7 +203,13 @@ export default function Home() {
                   </Button>
                 </Link>
               </div>
-
+              <div className="animate-in fade-in slide-in-from-right-4 duration-700">
+                <img
+                  src="https://private-us-east-1.manuscdn.com/sessionFile/ltJtUvczcY3Wqb4KhxLfLX/sandbox/47e40Jym9jyiSwfCwKitGu-img-5_1770472994000_na1fn_amVyb3V2aWxsZS1jbzItYWJzdHJhY3Q.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbHRKdFV2Y3pjWTNXcWI0S2h4TGZMWC9zYW5kYm94LzQ3ZTQwSnltOWp5aVN3ZkN3S2l0R3UtaW1nLTVfMTc3MDQ3Mjk5NDAwMF9uYTFmbl9hbVZ5YjNWMmFXeHNaUzFqYnpJdFlXSnpkSEpoWTNRLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE5MjAsaF8xOTIwL2Zvcm1hdCx3ZWJwL3F1YWxpdHkscV84MCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=E7JXbgDkLkjjEYDkJY2sGGnj9w2Ka0h11C-9mTnVP7WznXUUhQbSjfW6W23wbmRX9Uf4WaxLa6z6GBlmT31WQLVbYn4tApz-9a0EVOCdKSwb2zM8m5YN92yHJRkcJBQbt7GUQP5NHyDER6Vlrt7YtgPfdMUVkdcicdtFB3nVr0HdM7Esq7vxvZln~pHMT5Mhs~7C3CEJKo74l-Aul7kLdpwSjZ1XnGvdS7S8NOacQC9pYQl-AKRl3zc-U4LB3ujXfpwsoo-iV2YcT0QNun8OrbjLvxw4XNUq0S05YB5yGWEMLq62vpC4gZNJUPrJgq2Z8enz3DgBYzLwrKpPYDGqBg__"
+                  alt="Environmental sustainability"
+                  className="w-full rounded-3xl shadow-xl"
+                />
+              </div>
             </div>
           </div>
         </div>
