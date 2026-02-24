@@ -40,8 +40,8 @@ export default function ServiceAmenagement() {
       <section className="py-16 md:py-20">
         <div className="container">
           <img
-            src="/particulier.jpg"
-            alt="Aménagement pour particuliers"
+            src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/kqiDbQeXhEWXdhhW.jpg"
+            alt="Aménagement résidentiel - allée d'accès"
             className="w-full rounded-3xl object-cover h-96 md:h-96"
           />
         </div>
@@ -105,6 +105,20 @@ export default function ServiceAmenagement() {
                   <span className="text-lg text-muted-foreground">Aménagement paysager et plantations</span>
                 </li>
               </ul>
+            </div>
+
+            {/* Gallery */}
+            <div>
+              <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
+                Nos réalisations
+              </h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <img
+                  src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/cJVSOGTxFWgYBkJu.jpg"
+                  alt="Chantier commercial avec aménagement"
+                  className="w-full rounded-2xl object-cover h-64 md:h-72"
+                />
+              </div>
             </div>
 
             {/* CTA */}
