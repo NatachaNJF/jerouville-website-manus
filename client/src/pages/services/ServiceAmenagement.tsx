@@ -118,6 +118,11 @@ export default function ServiceAmenagement() {
                   alt="Chantier commercial avec aménagement"
                   className="w-full rounded-2xl object-cover h-64 md:h-72"
                 />
+                <img
+                  src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/KptFRpqJiLnGXppU.jpg"
+                  alt="Chantier résidentiel avec excavatrice Jérouville"
+                  className="w-full rounded-2xl object-cover h-64 md:h-72"
+                />
               </div>
             </div>
 
