@@ -93,12 +93,7 @@ export default function Home() {
               src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/mkSxbhaXRuTWacei.mov"
               type="video/mp4"
             />
-            {/* Fallback image pour les navigateurs non supportés */}
-            <img
-              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/YudJWVShPJaAxCPC.jpg"
-              alt="Construction site aerial view"
-              className="w-full h-full object-cover"
-            />
+
           </video>
           <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/70 to-background/30"></div>
         </div>
