@@ -30,23 +30,12 @@ export default function Home() {
   }, []);
 
   useEffect(() => {
-    // Lazy load la vidéo avec Intersection Observer
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries[0].isIntersecting && videoRef.current && !isVideoLoaded) {
-          videoRef.current.play().catch(() => {});
-          setIsVideoLoaded(true);
-        }
-      },
-      { threshold: 0.1 }
-    );
-
-    if (videoRef.current) {
-      observer.observe(videoRef.current);
+    // Lancer la vidéo immédiatement au chargement
+    if (videoRef.current && !isVideoLoaded) {
+      videoRef.current.play().catch(() => {});
+      setIsVideoLoaded(true);
     }
-
-    return () => observer.disconnect();
-  }, [isVideoLoaded]);
+  }, []);
 
   const services = [
     {
@@ -88,7 +77,7 @@ export default function Home() {
             muted
             loop
             playsInline
-            preload={isMobile ? "none" : "auto"}
+            preload="auto"
             className="w-full h-full object-cover"
 
           >
