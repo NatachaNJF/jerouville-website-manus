@@ -69,11 +69,11 @@ export default function ServiceVoiries() {
               <div className="space-y-6">
                 <div>
                   <h3 className="font-semibold text-lg text-foreground mb-2">Fondations solides</h3>
-                  <p className="text-muted-foreground">Nous préparons le terrain et posons les couches de fondation définies pour éviter les tassements différentiels et les déformations.</p>
+                  <p className="text-muted-foreground">Nous préparons minutieusement le terrain et posons des couches de fondation optimales pour éviter les tassements différentiels et les déformations.</p>
                 </div>
                 <div>
                   <h3 className="font-semibold text-lg text-foreground mb-2">Matériaux de qualité</h3>
-                  <p className="text-muted-foreground">Nous sélectionnons des matériaux certifiés et adaptés aux exigences des prescriptions du cahier des charges pour garantir une durabilité maximale.</p>
+                  <p className="text-muted-foreground">Nous sélectionnons des matériaux certifiés et adaptés aux conditions locales pour garantir une durabilité maximale.</p>
                 </div>
                 <div>
                   <h3 className="font-semibold text-lg text-foreground mb-2">Contrôle rigoureux</h3>

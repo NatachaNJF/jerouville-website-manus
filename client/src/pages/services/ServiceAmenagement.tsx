@@ -40,8 +40,8 @@ export default function ServiceAmenagement() {
       <section className="py-16 md:py-20">
         <div className="container">
           <img
-            src="/particulier.jpg"
-            alt="Aménagement pour particuliers"
+            src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/kqiDbQeXhEWXdhhW.jpg"
+            alt="Aménagement résidentiel - allée d'accès"
             className="w-full rounded-3xl object-cover h-96 md:h-96"
           />
         </div>
@@ -57,7 +57,7 @@ export default function ServiceAmenagement() {
                 Transformer votre propriété
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Votre terrain est un espace à valoriser. Qu'il s'agisse de créer une allée d'accès, de niveler un terrain en pente, d'installer une égouttage ou de réaliser un aménagement paysager, nous transformons vos idées en réalité. Nous écoutons vos souhaits et les adaptons à votre budget et aux contraintes du terrain.
+                Votre terrain est un espace à valoriser. Qu'il s'agisse de créer une allée d'accès, de niveler un terrain en pente, d'installer un système de drainage ou de réaliser un aménagement paysager, nous transformons vos idées en réalité. Nous écoutons vos souhaits et les adaptons à votre budget et aux contraintes du terrain.
               </p>
             </div>
 
@@ -98,7 +98,7 @@ export default function ServiceAmenagement() {
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                  <span className="text-lg text-muted-foreground">Égouttage et évacuation d'eau</span>
+                  <span className="text-lg text-muted-foreground">Systèmes de drainage et évacuation d'eau</span>
                 </li>
                 <li className="flex gap-4">
                   <div className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0"></div>
@@ -107,11 +107,30 @@ export default function ServiceAmenagement() {
               </ul>
             </div>
 
+            {/* Gallery */}
+            <div>
+              <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-6">
+                Nos réalisations
+              </h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <img
+                  src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/cJVSOGTxFWgYBkJu.jpg"
+                  alt="Chantier commercial avec aménagement"
+                  className="w-full rounded-2xl object-cover h-64 md:h-72"
+                />
+                <img
+                  src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/KptFRpqJiLnGXppU.jpg"
+                  alt="Chantier résidentiel avec excavatrice Jérouville"
+                  className="w-full rounded-2xl object-cover h-64 md:h-72"
+                />
+              </div>
+            </div>
+
             {/* CTA */}
             <div className="pt-8 space-y-4">
               <div>
                 <p className="text-muted-foreground mb-4">
-                  Remplissez directement votre demande de devis via le bouton ci-dessous. Nous vous répondrons au plus vite.
+                  Remplissez directement votre demande de devis via notre système Odoo. Nous vous répondrons au plus vite.
                 </p>
                 <a href="https://jerouville.odoo.com/form-b2c" target="_blank" rel="noopener noreferrer">
                   <Button size="lg" className="rounded-xl group">

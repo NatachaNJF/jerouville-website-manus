@@ -35,7 +35,7 @@ export default function PerformanceCO2() {
               {
                 icon: TrendingUp,
                 title: "Suivi et amélioration",
-                description: "Pour l'année 2023, voici comment se répartissent nos émissions",
+                description: "suivi régulier de nos performances environnementales et amélioration continue",
               },
               {
                 icon: Target,

@@ -36,13 +36,13 @@ export default function ServiceGenieCivil() {
         </div>
       </section>
 
-      {/* Image Section */}
+      {/* Image Section - Hero */}
       <section className="py-16 md:py-20">
         <div className="container">
           <img
-            src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&h=600&fit=crop"
-            alt="Chantier de génie civil - infrastructure"
-            className="w-full h-96 md:h-96 object-cover rounded-3xl"
+            src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/ofWwCyFRDiRbXZsf.jpg"
+            alt="Chantier ouvrages d'art - dalle béton"
+            className="w-full rounded-3xl object-cover h-96 md:h-96"
           />
         </div>
       </section>
@@ -107,16 +107,90 @@ export default function ServiceGenieCivil() {
               </ul>
             </div>
 
-            {/* CTA */}
-            <div className="pt-8">
-              <Link href="/contact">
-                <Button size="lg" className="rounded-xl group">
-                  Nous contacter pour un projet
-                  <ArrowRight size={18} className="ml-2 transition-transform group-hover:translate-x-1" />
-                </Button>
-              </Link>
-            </div>
           </div>
+        </div>
+      </section>
+
+      {/* Gallery - Nos réalisations */}
+      <section className="py-16 md:py-20">
+        <div className="container max-w-3xl">
+          <h2 className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-8">
+            Nos réalisations
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/YWqVsLmicTlivUDj.jpg"
+              alt="Ouvrage béton avec excavatrice"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/RwAIldDrddXFAeYf.jpg"
+              alt="Tranchée avec conduite grise"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/TCdZXrnGPrcRxRBq.jpg"
+              alt="Chantier avec engins Jérouville"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/MLaDpFPjplNohQoq.jpg"
+              alt="Blocs béton préfabriqués"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/ZXaQoBoOOiQxOvvE.jpg"
+              alt="Aménagement paysager chantier"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/griQapxdlOBUhPrg.jpg"
+              alt="Excavatrice en action"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/cawmUmSYWPkDhgei.jpg"
+              alt="Engin Jérouville avec blocs"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/DPMOpcbwfXryRJkK.jpg"
+              alt="Chantier en zone naturelle"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/ScOQzrdeAIxevpCm.jpg"
+              alt="Béton coulé en place"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/JfIElIxHdAgJZEml.jpg"
+              alt="Protection d'arbre ancien"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/vwhXdzvOgHgzxztr.jpg"
+              alt="Passerelle métallique"
+              className="w-full rounded-2xl object-cover h-64"
+            />
+            <img
+              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/mcpIzPvGNxkcPqrI.jpg"
+              alt="Terrassement et fondations"
+              className="w-full rounded-2xl object-cover h-64 md:col-span-2"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-16 md:py-20">
+        <div className="container max-w-3xl">
+          <Link href="/contact">
+            <Button size="lg" className="rounded-xl group">
+              Nous contacter pour un projet
+              <ArrowRight size={18} className="ml-2 transition-transform group-hover:translate-x-1" />
+            </Button>
+          </Link>
         </div>
       </section>
     </div>

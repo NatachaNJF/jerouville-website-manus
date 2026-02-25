@@ -1,12 +1,11 @@
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
-import { Route, Switch, useLocation } from "wouter";
+import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
-import { useEffect } from "react";
 import Home from "./pages/Home";
 import Services from "./pages/Services";
 import ServiceEgouts from "./pages/services/ServiceEgouts";
@@ -25,12 +24,6 @@ import RGPD from "./pages/RGPD";
 import Realisations from "./pages/Realisations";
 
 function Router() {
-  const [location] = useLocation();
-
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [location]);
-
   return (
     <>
       <Header />
