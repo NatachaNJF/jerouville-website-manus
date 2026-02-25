@@ -52,24 +52,28 @@ export default function Home() {
     {
       icon: null,
       iconImg: SEWER_ICON_URL,
-      title: "Égouts et collecteurs",
-      description: "Installation professionnelle de systèmes d'évacuation et de collecte des eaux usées pour infrastructures publiques et privées.",
+      title: "\u00c9gouts et collecteurs",
+      description: "Installation professionnelle de syst\u00e8mes d'\u00e9vacuation et de collecte des eaux us\u00e9es pour infrastructures publiques et priv\u00e9es.",
+      href: "/services/egouts",
     },
     {
       icon: Droplet,
       title: "Canalisations et distributions d'eau",
-      description: "Pose et maintenance de réseaux de distribution d'eau potable avec expertise technique et respect des normes.",
+      description: "Pose et maintenance de r\u00e9seaux de distribution d'eau potable avec expertise technique et respect des normes.",
+      href: "/services/canalisations",
     },
     {
       icon: null,
       iconImg: RAILWAY_ICON_URL,
-      title: "Voies ferrées",
-      description: "Construction et entretien d'infrastructures ferroviaires avec équipements spécialisés et équipes qualifiées.",
+      title: "Voies ferr\u00e9es",
+      description: "Construction et entretien d'infrastructures ferroviaires avec \u00e9quipements sp\u00e9cialis\u00e9s et \u00e9quipes qualifi\u00e9es.",
+      href: "/services/voies-ferrees",
     },
     {
       icon: Cable,
-      title: "Câbles électriques et téléphoniques",
-      description: "Installation de réseaux de télécommunication et d'alimentation électrique souterrains.",
+      title: "C\u00e2bles \u00e9lectriques et t\u00e9l\u00e9phoniques",
+      description: "Installation de r\u00e9seaux de t\u00e9l\u00e9communication et d'alimentation \u00e9lectrique souterrains.",
+      href: "/services/cables",
     },
   ];
 
@@ -144,23 +148,24 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {services.map((service, index) => (
-              <Card
-                key={index}
-                className="rounded-3xl border-border hover:shadow-lg transition-all duration-500 animate-in fade-in slide-in-from-bottom-4"
-                style={{ animationDelay: `${index * 100}ms` }}
-              >
-                <CardContent className="p-8">
-                  <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
-                    {service.icon ? (
-                      <service.icon size={28} className="text-primary" />
-                    ) : service.iconImg ? (
-                      <img src={service.iconImg} alt={service.title} className="w-32 h-32 object-contain" />
-                    ) : null}
-                  </div>
-                  <h3 className="font-heading text-2xl font-semibold mb-4">{service.title}</h3>
-                  <p className="text-muted-foreground leading-relaxed">{service.description}</p>
-                </CardContent>
-              </Card>
+              <Link key={index} href={service.href}>
+                <Card
+                  className="rounded-3xl border-border hover:shadow-lg transition-all duration-500 animate-in fade-in slide-in-from-bottom-4 cursor-pointer"
+                  style={{ animationDelay: `${index * 100}ms` }}
+                >
+                  <CardContent className="p-8">
+                    <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
+                      {service.icon ? (
+                        <service.icon size={28} className="text-primary" />
+                      ) : service.iconImg ? (
+                        <img src={service.iconImg} alt={service.title} className="w-32 h-32 object-contain" />
+                      ) : null}
+                    </div>
+                    <h3 className="font-heading text-2xl font-semibold mb-4">{service.title}</h3>
+                    <p className="text-muted-foreground leading-relaxed">{service.description}</p>
+                  </CardContent>
+                </Card>
+              </Link>
             ))}
           </div>
 
