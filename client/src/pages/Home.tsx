@@ -88,22 +88,22 @@ export default function Home() {
             />
 
           </video>
-          <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/70 to-background/30"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-black/20"></div>
         </div>
 
         {/* Hero Content */}
         <div className="container relative z-10">
           <div className="w-full animate-in fade-in slide-in-from-bottom-4 duration-700">
             <Link href="/performance-co2">
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-6 cursor-pointer hover:bg-primary/20 transition-colors">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary text-white text-sm font-medium mb-6 cursor-pointer hover:bg-primary/90 transition-colors">
                 <Leaf size={16} />
                 <span>Engagement environnemental</span>
               </div>
             </Link>
-            <h1 className="font-heading text-5xl md:text-6xl lg:text-7xl font-semibold text-foreground mb-6 leading-tight">
+            <h1 className="font-heading text-5xl md:text-6xl lg:text-7xl font-semibold text-white mb-6 leading-tight">
               Bâtir les infrastructures de demain
             </h1>
-            <p className="text-lg md:text-xl text-foreground/70 mb-8 leading-relaxed max-w-full">
+            <p className="text-lg md:text-xl text-white/90 mb-8 leading-relaxed max-w-full">
               Depuis plusieurs décennies, Jérouville SA réalise des travaux publics et privés de qualité. Situés au centre de la province du Luxembourg, nous travaillons dans toute la Wallonie. Notre expertise couvre l'ensemble des infrastructures essentielles.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
@@ -114,7 +114,7 @@ export default function Home() {
                 </Button>
               </Link>
               <Link href="/contact">
-                <Button size="lg" variant="outline" className="rounded-xl">
+                <Button size="lg" variant="outline" className="rounded-xl text-white border-white hover:bg-white/10">
                   Nous contacter
                 </Button>
               </Link>
