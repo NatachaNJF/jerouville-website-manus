@@ -57,7 +57,7 @@ export default function ServiceCanalisations() {
                 Enjeux critiques
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                L'eau et le gaz sont des ressources vitales qui exigent des réseaux fiables, sécurisés et conformes aux normes strictes. Une fuite d'eau peut causer des dégâts structurels massifs, tandis qu'une fuite de gaz présente des risques de sécurité graves. Nous garantissons l'intégrité de ces réseaux essentiels.
+                L'eau et le gaz sont des ressources vitales qui exigent des réseaux fiables, sécurisés et conformes aux normes strictes. Une fuite d'eau peut causer des dégâts structurels massifs, tandis qu'une fuite de gaz présente des risques de sécurité graves.
               </p>
             </div>
 
@@ -69,15 +69,15 @@ export default function ServiceCanalisations() {
               <div className="space-y-6">
                 <div>
                   <h3 className="font-semibold text-lg text-foreground mb-2">Conformité réglementaire</h3>
-                  <p className="text-muted-foreground">Tous nos travaux respectent les normes EN, les standards de potabilité et les protocoles de sécurité gaz en vigueur en Wallonie.</p>
+                  <p className="text-muted-foreground">Tous nos travaux respectent les cahiers des charges clients (Ores, SWDE, administrations communales), les standards de potabilité et les protocoles de sécurité gaz en vigueur en Wallonie.</p>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-lg text-foreground mb-2">Matériaux durables</h3>
-                  <p className="text-muted-foreground">Nous sélectionnons des conduites résistantes à la corrosion et aux variations de pression pour une durée de vie maximale.</p>
+                  <h3 className="font-semibold text-lg text-foreground mb-2">Qualité de pose</h3>
+                  <p className="text-muted-foreground">Nous sélectionnons des conduites résistantes à la corrosion et aux variations de pression, avec agrément des poseurs et pose irréprochable.</p>
                 </div>
                 <div>
                   <h3 className="font-semibold text-lg text-foreground mb-2">Étanchéité garantie</h3>
-                  <p className="text-muted-foreground">Chaque connexion est testée et validée pour éliminer tout risque de fuite ou de contamination.</p>
+                  <p className="text-muted-foreground">Chaque connexion est soumise à une épreuve d'étanchéité pour éliminer tout risque de fuite ou de contamination.</p>
                 </div>
               </div>
             </div>

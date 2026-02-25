@@ -57,7 +57,7 @@ export default function ServiceCables() {
                 Connecter les territoires
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                L'électricité et les télécommunications sont les artères numériques et énergétiques de nos sociétés. Une pose de câble mal exécutée peut causer des interruptions de service, des dégâts matériels ou des risques de sécurité. Nous garantissons des réseaux souterrains robustes, sécurisés et performants.
+                L'électricité et les télécommunications sont les artères numériques et énergétiques de nos sociétés. Une pose de câble mal exécutée peut causer des interruptions de service, des dégâts matériels ou des risques de sécurité.
               </p>
             </div>
 
@@ -69,15 +69,15 @@ export default function ServiceCables() {
               <div className="space-y-6">
                 <div>
                   <h3 className="font-semibold text-lg text-foreground mb-2">Technologie de pointe</h3>
-                  <p className="text-muted-foreground">Nous utilisons des équipements modernes pour le forage, la pose et la protection des câbles, minimisant les risques et optimisant les délais.</p>
+                  <p className="text-muted-foreground">Nous utilisons des équipements modernes pour le forage sous voirie, la pose et la protection des câbles, entraves au trafic, minimisant les risques et optimisant les délais.</p>
                 </div>
                 <div>
                   <h3 className="font-semibold text-lg text-foreground mb-2">Sécurité maximale</h3>
-                  <p className="text-muted-foreground">Chaque câble est posé avec les protections appropriées (gaines, conduits) et marqué clairement pour éviter les endommagements futurs.</p>
+                  <p className="text-muted-foreground">Chaque câble est posé avec les protections appropriées (gaine, toille, couvre-câbles) et marqué clairement pour éviter les endommagements futurs.</p>
                 </div>
                 <div>
                   <h3 className="font-semibold text-lg text-foreground mb-2">Respect des normes</h3>
-                  <p className="text-muted-foreground">Nos interventions suivent les standards CENELEC, les règles de sécurité électrique et les protocoles de télécommunication en vigueur.</p>
+                  <p className="text-muted-foreground">Nos interventions suivent les cahiers des charges clients (Ores, Orange, Proximus, SPW, poses privées), les règles de sécurité électrique et les protocoles de télécommunication en vigueur.</p>
                 </div>
               </div>
             </div>
