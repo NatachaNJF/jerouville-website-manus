@@ -40,29 +40,29 @@ export default function Home() {
   const services = [
     {
       icon: null,
-      iconImg: RAILWAY_ICON_URL,
-      title: "Voies ferrées",
-      description: "Construction et entretien d'infrastructures ferroviaires avec équipements spécialisés et équipes qualifiées.",
-      href: "/services/voies-ferrees",
-    },
-    {
-      icon: Hammer,
-      title: "Voiries",
-      description: "Création et rénovation de routes, chemins d'accès et surfaces de circulation avec expertise en fondations et revêtements.",
-      href: "/services/voiries",
-    },
-    {
-      icon: null,
       iconImg: SEWER_ICON_URL,
-      title: "Égouts et collecteurs",
-      description: "Installation professionnelle de systèmes d'évacuation et de collecte des eaux usées pour infrastructures publiques et privées.",
+      title: "\u00c9gouts et collecteurs",
+      description: "Installation professionnelle de syst\u00e8mes d'\u00e9vacuation et de collecte des eaux us\u00e9es pour infrastructures publiques et priv\u00e9es.",
       href: "/services/egouts",
     },
     {
       icon: Droplet,
       title: "Canalisations et distributions d'eau",
-      description: "Pose et maintenance de réseaux de distribution d'eau potable avec expertise technique et respect des normes.",
+      description: "Pose et maintenance de r\u00e9seaux de distribution d'eau potable avec expertise technique et respect des normes.",
       href: "/services/canalisations",
+    },
+    {
+      icon: null,
+      iconImg: RAILWAY_ICON_URL,
+      title: "Voies ferr\u00e9es",
+      description: "Construction et entretien d'infrastructures ferroviaires avec \u00e9quipements sp\u00e9cialis\u00e9s et \u00e9quipes qualifi\u00e9es.",
+      href: "/services/voies-ferrees",
+    },
+    {
+      icon: Cable,
+      title: "C\u00e2bles \u00e9lectriques et t\u00e9l\u00e9phoniques",
+      description: "Installation de r\u00e9seaux de t\u00e9l\u00e9communication et d'alimentation \u00e9lectrique souterrains.",
+      href: "/services/cables",
     },
   ];
 
@@ -88,22 +88,22 @@ export default function Home() {
             />
 
           </video>
-          <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-black/20"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/70 to-background/30"></div>
         </div>
 
         {/* Hero Content */}
         <div className="container relative z-10">
           <div className="w-full animate-in fade-in slide-in-from-bottom-4 duration-700">
             <Link href="/performance-co2">
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary text-white text-sm font-medium mb-6 cursor-pointer hover:bg-primary/90 transition-colors">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-6 cursor-pointer hover:bg-primary/20 transition-colors">
                 <Leaf size={16} />
                 <span>Engagement environnemental</span>
               </div>
             </Link>
-            <h1 className="font-heading text-5xl md:text-6xl lg:text-7xl font-semibold text-white mb-6 leading-tight">
+            <h1 className="font-heading text-5xl md:text-6xl lg:text-7xl font-semibold text-foreground mb-6 leading-tight">
               Bâtir les infrastructures de demain
             </h1>
-            <p className="text-lg md:text-xl text-white/90 mb-8 leading-relaxed max-w-full">
+            <p className="text-lg md:text-xl text-foreground/70 mb-8 leading-relaxed max-w-full">
               Depuis plusieurs décennies, Jérouville SA réalise des travaux publics et privés de qualité. Situés au centre de la province du Luxembourg, nous travaillons dans toute la Wallonie. Notre expertise couvre l'ensemble des infrastructures essentielles.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
@@ -114,7 +114,7 @@ export default function Home() {
                 </Button>
               </Link>
               <Link href="/contact">
-                <Button size="lg" variant="outline" className="rounded-xl text-white border-white hover:bg-white/10">
+                <Button size="lg" variant="outline" className="rounded-xl">
                   Nous contacter
                 </Button>
               </Link>
