@@ -30,46 +30,39 @@ export default function Home() {
   }, []);
 
   useEffect(() => {
-    // Lazy load la vidéo avec Intersection Observer
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries[0].isIntersecting && videoRef.current && !isVideoLoaded) {
-          videoRef.current.play().catch(() => {});
-          setIsVideoLoaded(true);
-        }
-      },
-      { threshold: 0.1 }
-    );
-
-    if (videoRef.current) {
-      observer.observe(videoRef.current);
+    // Lancer la vidéo immédiatement au chargement
+    if (videoRef.current && !isVideoLoaded) {
+      videoRef.current.play().catch(() => {});
+      setIsVideoLoaded(true);
     }
-
-    return () => observer.disconnect();
-  }, [isVideoLoaded]);
+  }, []);
 
   const services = [
     {
       icon: null,
+      iconImg: RAILWAY_ICON_URL,
+      title: "Voies ferr\u00e9es",
+      description: "Construction et entretien d'infrastructures ferroviaires avec \u00e9quipements sp\u00e9cialis\u00e9s et \u00e9quipes qualifi\u00e9es.",
+      href: "/services/voies-ferrees",
+    },
+    {
+      icon: Hammer,
+      title: "Voiries",
+      description: "Construction et maintenance de voiries publiques et priv\u00e9es avec expertise technique et respect des normes.",
+      href: "/services/voiries",
+    },
+    {
+      icon: null,
       iconImg: SEWER_ICON_URL,
-      title: "Égouts et collecteurs",
-      description: "Installation professionnelle de systèmes d'évacuation et de collecte des eaux usées pour infrastructures publiques et privées.",
+      title: "\u00c9gouts et collecteurs",
+      description: "Installation professionnelle de syst\u00e8mes d'\u00e9vacuation et de collecte des eaux us\u00e9es pour infrastructures publiques et priv\u00e9es.",
+      href: "/services/egouts",
     },
     {
       icon: Droplet,
       title: "Canalisations et distributions d'eau",
-      description: "Pose et maintenance de réseaux de distribution d'eau potable avec expertise technique et respect des normes.",
-    },
-    {
-      icon: null,
-      iconImg: RAILWAY_ICON_URL,
-      title: "Voies ferrées",
-      description: "Construction et entretien d'infrastructures ferroviaires avec équipements spécialisés et équipes qualifiées.",
-    },
-    {
-      icon: Cable,
-      title: "Câbles électriques et téléphoniques",
-      description: "Installation de réseaux de télécommunication et d'alimentation électrique souterrains.",
+      description: "Pose et maintenance de r\u00e9seaux de distribution d'eau potable avec expertise technique et respect des normes.",
+      href: "/services/canalisations",
     },
   ];
 
@@ -84,21 +77,16 @@ export default function Home() {
             muted
             loop
             playsInline
-            preload={isMobile ? "none" : "auto"}
+            preload="auto"
             className="w-full h-full object-cover"
-            poster="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/YudJWVShPJaAxCPC.jpg"
+
           >
             {/* Format WebM pour les navigateurs modernes (plus léger) */}
             <source
               src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/mkSxbhaXRuTWacei.mov"
               type="video/mp4"
             />
-            {/* Fallback image pour les navigateurs non supportés */}
-            <img
-              src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/YudJWVShPJaAxCPC.jpg"
-              alt="Construction site aerial view"
-              className="w-full h-full object-cover"
-            />
+
           </video>
           <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/70 to-background/30"></div>
         </div>
@@ -149,23 +137,24 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {services.map((service, index) => (
-              <Card
-                key={index}
-                className="rounded-3xl border-border hover:shadow-lg transition-all duration-500 animate-in fade-in slide-in-from-bottom-4"
-                style={{ animationDelay: `${index * 100}ms` }}
-              >
-                <CardContent className="p-8">
-                  <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
-                    {service.icon ? (
-                      <service.icon size={28} className="text-primary" />
-                    ) : service.iconImg ? (
-                      <img src={service.iconImg} alt={service.title} className="w-32 h-32 object-contain" />
-                    ) : null}
-                  </div>
-                  <h3 className="font-heading text-2xl font-semibold mb-4">{service.title}</h3>
-                  <p className="text-muted-foreground leading-relaxed">{service.description}</p>
-                </CardContent>
-              </Card>
+              <Link key={index} href={service.href}>
+                <Card
+                  className="rounded-3xl border-border hover:shadow-lg transition-all duration-500 animate-in fade-in slide-in-from-bottom-4 cursor-pointer"
+                  style={{ animationDelay: `${index * 100}ms` }}
+                >
+                  <CardContent className="p-8">
+                    <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
+                      {service.icon ? (
+                        <service.icon size={28} className="text-primary" />
+                      ) : service.iconImg ? (
+                        <img src={service.iconImg} alt={service.title} className="w-32 h-32 object-contain" />
+                      ) : null}
+                    </div>
+                    <h3 className="font-heading text-2xl font-semibold mb-4">{service.title}</h3>
+                    <p className="text-muted-foreground leading-relaxed">{service.description}</p>
+                  </CardContent>
+                </Card>
+              </Link>
             ))}
           </div>
 

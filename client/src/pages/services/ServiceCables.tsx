@@ -30,7 +30,7 @@ export default function ServiceCables() {
               Pose de câbles téléphoniques et électriques
             </h1>
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
-              Installation de réseaux de télécommunication et d'alimentation électrique souterrains avec expertise professionnelle.
+              Installation de réseaux de télécommunication et d'alimentation électrique souterrains, incluant la pose de gaine, toille, couvre-câbles et câbles avec raccordements certifiés.
             </p>
           </div>
         </div>
@@ -69,15 +69,15 @@ export default function ServiceCables() {
               <div className="space-y-6">
                 <div>
                   <h3 className="font-semibold text-lg text-foreground mb-2">Technologie de pointe</h3>
-                  <p className="text-muted-foreground">Nous utilisons des équipements modernes pour le forage, la pose et la protection des câbles, minimisant les risques et optimisant les délais.</p>
+                  <p className="text-muted-foreground">Nos équipes réalisent des tranchées et forage sous voirie pour minimiser les entraves au trafic et l'impact sur l'environnement urbain.</p>
                 </div>
                 <div>
                   <h3 className="font-semibold text-lg text-foreground mb-2">Sécurité maximale</h3>
-                  <p className="text-muted-foreground">Chaque câble est posé avec les protections appropriées (gaines, conduits) et marqué clairement pour éviter les endommagements futurs.</p>
+                  <p className="text-muted-foreground">Chaque câble est posé avec les protections appropriées (gaine, toille, couvre-câbles) et marqué clairement pour éviter les endommagements futurs.</p>
                 </div>
                 <div>
                   <h3 className="font-semibold text-lg text-foreground mb-2">Respect des normes</h3>
-                  <p className="text-muted-foreground">Nos interventions suivent les standards CENELEC, les règles de sécurité électrique et les protocoles de télécommunication en vigueur.</p>
+                  <p className="text-muted-foreground">Nos interventions suivent les cahiers des charges clients (Ores, Orange, Proximus) pour chaque installation.</p>
                 </div>
               </div>
             </div>
