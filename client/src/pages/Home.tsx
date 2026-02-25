@@ -40,29 +40,29 @@ export default function Home() {
   const services = [
     {
       icon: null,
+      iconImg: RAILWAY_ICON_URL,
+      title: "Voies ferrées",
+      description: "Construction et entretien d'infrastructures ferroviaires avec équipements spécialisés et équipes qualifiées.",
+      href: "/services/voies-ferrees",
+    },
+    {
+      icon: Hammer,
+      title: "Voiries",
+      description: "Création et rénovation de routes, chemins d'accès et surfaces de circulation avec expertise en fondations et revêtements.",
+      href: "/services/voiries",
+    },
+    {
+      icon: null,
       iconImg: SEWER_ICON_URL,
-      title: "\u00c9gouts et collecteurs",
-      description: "Installation professionnelle de syst\u00e8mes d'\u00e9vacuation et de collecte des eaux us\u00e9es pour infrastructures publiques et priv\u00e9es.",
+      title: "Égouts et collecteurs",
+      description: "Installation professionnelle de systèmes d'évacuation et de collecte des eaux usées pour infrastructures publiques et privées.",
       href: "/services/egouts",
     },
     {
       icon: Droplet,
       title: "Canalisations et distributions d'eau",
-      description: "Pose et maintenance de r\u00e9seaux de distribution d'eau potable avec expertise technique et respect des normes.",
+      description: "Pose et maintenance de réseaux de distribution d'eau potable avec expertise technique et respect des normes.",
       href: "/services/canalisations",
-    },
-    {
-      icon: null,
-      iconImg: RAILWAY_ICON_URL,
-      title: "Voies ferr\u00e9es",
-      description: "Construction et entretien d'infrastructures ferroviaires avec \u00e9quipements sp\u00e9cialis\u00e9s et \u00e9quipes qualifi\u00e9es.",
-      href: "/services/voies-ferrees",
-    },
-    {
-      icon: Cable,
-      title: "C\u00e2bles \u00e9lectriques et t\u00e9l\u00e9phoniques",
-      description: "Installation de r\u00e9seaux de t\u00e9l\u00e9communication et d'alimentation \u00e9lectrique souterrains.",
-      href: "/services/cables",
     },
   ];
 
