@@ -86,7 +86,7 @@ export default function Home() {
             playsInline
             preload={isMobile ? "none" : "auto"}
             className="w-full h-full object-cover"
-            poster="https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/YudJWVShPJaAxCPC.jpg"
+
           >
             {/* Format WebM pour les navigateurs modernes (plus léger) */}
             <source
