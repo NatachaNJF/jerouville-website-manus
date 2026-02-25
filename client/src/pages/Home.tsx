@@ -48,7 +48,7 @@ export default function Home() {
     {
       icon: Hammer,
       title: "Voiries",
-      description: "Construction et maintenance de voiries publiques et privées avec expertise technique et respect des normes.",
+      description: "Création et rénovation de routes, chemins d'accès et surfaces de circulation avec expertise en fondations et revêtements.",
       href: "/services/voiries",
     },
     {
