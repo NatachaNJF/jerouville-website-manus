@@ -39,10 +39,8 @@ export default function Footer() {
                 { href: "/contact", label: "Contact" },
               ].map((item) => (
                 <li key={item.href}>
-                  <Link href={item.href}>
-                    <a className="text-muted-foreground hover:text-foreground transition-colors text-sm">
-                      {item.label}
-                    </a>
+                  <Link href={item.href} className="text-muted-foreground hover:text-foreground transition-colors text-sm">
+                    {item.label}
                   </Link>
                 </li>
               ))}
@@ -133,10 +131,8 @@ export default function Footer() {
           <p className="text-muted-foreground text-sm">
             © {new Date().getFullYear()} Jérouville SA - BE 0413.825.754 - Tous droits réservés
           </p>
-          <Link href="/rgpd">
-            <a className="text-muted-foreground hover:text-foreground transition-colors text-sm">
-              Politique de confidentialité
-            </a>
+          <Link href="/rgpd" className="text-muted-foreground hover:text-foreground transition-colors text-sm">
+            Politique de confidentialité
           </Link>
         </div>
       </div>

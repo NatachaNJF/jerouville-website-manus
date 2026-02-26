@@ -30,7 +30,7 @@ export default function ServiceCables() {
               Pose de câbles téléphoniques et électriques
             </h1>
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
-              Installation de réseaux de télécommunication et d'alimentation électrique souterrains, incluant la pose de gaine, toille, couvre-câbles et câbles avec raccordements certifiés.
+              Installation de réseaux de télécommunication et d'alimentation électrique souterrains, incluant la pose de gaine, toile, couvre-câbles et câbles avec raccordements certifiés.
             </p>
           </div>
         </div>
@@ -73,7 +73,7 @@ export default function ServiceCables() {
                 </div>
                 <div>
                   <h3 className="font-semibold text-lg text-foreground mb-2">Sécurité maximale</h3>
-                  <p className="text-muted-foreground">Chaque câble est posé avec les protections appropriées (gaine, toille, couvre-câbles) et marqué clairement pour éviter les endommagements futurs.</p>
+                  <p className="text-muted-foreground">Chaque câble est posé avec les protections appropriées (gaine, toile, couvre-câbles) et marqué clairement pour éviter les endommagements futurs.</p>
                 </div>
                 <div>
                   <h3 className="font-semibold text-lg text-foreground mb-2">Respect des normes</h3>

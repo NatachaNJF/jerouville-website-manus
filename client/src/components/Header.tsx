@@ -28,14 +28,12 @@ export default function Header() {
       <div className="container">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <Link href="/">
-            <a className="flex items-center gap-3 group">
-              <img 
-                src="/logo.jpg" 
-                alt="Jérouville SA" 
-                className="h-16 w-auto transition-transform duration-300 group-hover:scale-105"
-              />
-            </a>
+          <Link href="/" className="flex items-center gap-3 group">
+            <img 
+              src="/logo.jpg" 
+              alt="Jérouville SA" 
+              className="h-16 w-auto transition-transform duration-300 group-hover:scale-105"
+            />
           </Link>
 
           {/* Desktop Navigation */}
@@ -43,16 +41,16 @@ export default function Header() {
             {navItems.map((item) => {
               const isActive = location === item.href;
               return (
-                <Link key={item.href} href={item.href}>
-                  <a
-                    className={`px-3 py-2 rounded-lg text-xs md:text-sm font-medium transition-all duration-300 whitespace-nowrap ${
-                      isActive
-                        ? "bg-accent text-accent-foreground"
-                        : "text-foreground/70 hover:text-foreground hover:bg-muted"
-                    }`}
-                  >
-                    {item.label}
-                  </a>
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className={`px-3 py-2 rounded-lg text-xs md:text-sm font-medium transition-all duration-300 whitespace-nowrap ${
+                    isActive
+                      ? "bg-accent text-accent-foreground"
+                      : "text-foreground/70 hover:text-foreground hover:bg-muted"
+                  }`}
+                >
+                  {item.label}
                 </Link>
               );
             })}
@@ -81,17 +79,17 @@ export default function Header() {
             {navItems.map((item) => {
               const isActive = location === item.href;
               return (
-                <Link key={item.href} href={item.href}>
-                  <a
-                    className={`block px-4 py-2 rounded-lg text-sm font-medium transition-all ${
-                      isActive
-                        ? "bg-accent text-accent-foreground"
-                        : "text-foreground/70 hover:text-foreground hover:bg-muted"
-                    }`}
-                    onClick={() => setMobileMenuOpen(false)}
-                  >
-                    {item.label}
-                  </a>
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className={`block px-4 py-2 rounded-lg text-sm font-medium transition-all ${
+                    isActive
+                      ? "bg-accent text-accent-foreground"
+                      : "text-foreground/70 hover:text-foreground hover:bg-muted"
+                  }`}
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  {item.label}
                 </Link>
               );
             })}
