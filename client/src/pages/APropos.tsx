@@ -100,23 +100,23 @@ export default function APropos() {
               <ul className="space-y-4">
                 <li className="flex items-start gap-3">
                   <CheckCircle size={24} className="text-primary flex-shrink-0 mt-0.5" />
-                  <span>Fournir les ressources nécessaires pour atteindre nos objectifs de qualité et de sécurité</span>
+                  <span>fournir les ressources nécessaires pour atteindre nos objectifs de qualité et de sécurité</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <CheckCircle size={24} className="text-primary flex-shrink-0 mt-0.5" />
-                  <span>Former et sensibiliser nos équipes aux normes et aux bonnes pratiques</span>
+                  <span>former et sensibiliser nos équipes aux normes et aux bonnes pratiques</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <CheckCircle size={24} className="text-primary flex-shrink-0 mt-0.5" />
-                  <span>Respecter la législation et les réglementations applicables</span>
+                  <span>respecter la législation et les réglementations applicables</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <CheckCircle size={24} className="text-primary flex-shrink-0 mt-0.5" />
-                  <span>Réduire notre empreinte environnementale et promouvoir la durabilité</span>
+                  <span>réduire notre empreinte environnementale et promouvoir la durabilité</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <CheckCircle size={24} className="text-primary flex-shrink-0 mt-0.5" />
-                  <span>Écouter et répondre aux attentes de nos clients, collaborateurs et partenaires</span>
+                  <span>écouter et répondre aux attentes de nos clients, collaborateurs et partenaires</span>
                 </li>
               </ul>
               <p className="mt-8 font-semibold">
