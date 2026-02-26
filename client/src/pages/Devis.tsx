@@ -20,7 +20,7 @@ export default function Devis() {
             Demander un devis
           </h1>
           <p className="text-base md:text-lg text-muted-foreground max-w-full">
-            Vous allez être redirigé vers notre formulaire de devis Odoo. Notre équipe vous répondra dans les meilleurs délais.
+            Vous allez être redirigé vers notre formulaire de devis en ligne. Notre équipe vous répondra dans les meilleurs délais.
           </p>
         </div>
       </section>
@@ -32,7 +32,7 @@ export default function Devis() {
             <div>
               <p className="text-foreground font-medium mb-2">Redirection en cours...</p>
               <p className="text-sm text-muted-foreground">
-                Vous allez être redirigé vers notre formulaire Odoo dans quelques secondes. Si la redirection ne fonctionne pas, cliquez sur le bouton ci-dessous.
+                Vous allez être redirigé vers notre formulaire en ligne dans quelques secondes. Si la redirection ne fonctionne pas, cliquez sur le bouton ci-dessous.
               </p>
             </div>
           </div>
@@ -43,7 +43,7 @@ export default function Devis() {
             </p>
             <a href="https://jerouville.odoo.com/form-b2c">
               <Button size="lg" className="rounded-xl group">
-                Accéder au formulaire Odoo
+                Accéder au formulaire de devis
                 <ArrowRight size={18} className="ml-2 transition-transform group-hover:translate-x-1" />
               </Button>
             </a>

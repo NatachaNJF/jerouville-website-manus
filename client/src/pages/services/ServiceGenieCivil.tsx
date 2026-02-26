@@ -7,7 +7,7 @@ Design: Minimalisme Organique Scandinave
 
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
+
 import { ArrowRight, ArrowLeft, Zap } from "lucide-react";
 
 export default function ServiceGenieCivil() {

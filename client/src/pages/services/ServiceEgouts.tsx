@@ -7,7 +7,7 @@ Design: Minimalisme Organique Scandinave
 
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
+
 import { ArrowRight, ArrowLeft } from "lucide-react";
 
 const SEWER_ICON_URL = "https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/lVdhPfFwVKtsOuNq.png";
@@ -25,8 +25,8 @@ export default function ServiceEgouts() {
             </Button>
           </Link>
           <div className="w-full">
-            <div className="w-24 h-24 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
-              <img src={SEWER_ICON_URL} alt="Égout" className="w-32 h-32 object-contain" />
+            <div className="w-32 h-32 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
+              <img src={SEWER_ICON_URL} alt="Égout" className="w-24 h-24 object-contain" />
             </div>
             <h1 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-3">
               Pose d'égouts et de collecteurs

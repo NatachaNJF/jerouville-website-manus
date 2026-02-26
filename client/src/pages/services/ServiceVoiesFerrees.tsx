@@ -7,7 +7,7 @@ Design: Minimalisme Organique Scandinave
 
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
+
 import { ArrowRight, ArrowLeft } from "lucide-react";
 
 const RAILWAY_ICON_URL = "https://files.manuscdn.com/user_upload_by_module/session_file/310519663339733908/ArUvCIPjpQbvzcKH.png";
