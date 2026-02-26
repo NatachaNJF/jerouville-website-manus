@@ -213,7 +213,7 @@ export default function Home() {
                 Un projet en tête ?
               </h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed">
-                Notre équipe est à votre disposition pour étudier vos besoins et vous proposer une solution adaptée. Contactez-nous pour discuter de votre projet.
+                Que vous ayez besoin d'une infrastructure publique, d'un aménagement privé ou d'une solution spécialisée, notre équipe expérimentée est à votre écoute. Nous étudions vos besoins spécifiques, évaluons les contraintes techniques et environnementales, puis vous proposons une solution adaptée à votre budget et vos délais. Contactez-nous dès aujourd'hui pour discuter de votre projet et découvrir comment Jérouville peut vous accompagner.
               </p>
               <Link href="/contact">
                 <Button size="lg" className="rounded-xl group">
