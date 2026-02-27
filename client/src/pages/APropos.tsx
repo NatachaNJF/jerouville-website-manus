@@ -18,18 +18,34 @@ export default function APropos() {
       <section className="py-16 md:py-20">
         <div className="container">
           {/* Notre histoire */}
-          <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
-            <div>
-              <h2 className="font-heading text-4xl font-semibold text-foreground mb-6">
-                Notre histoire
-              </h2>
-              <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                Depuis plusieurs décennies, Jérouville SA construit les infrastructures essentielles de la Wallonie. De notre base à Libramont, nous avons étendu nos opérations sur tout le territoire régional, travaillant pour les plus grandes communes, Infrabel, les distributeurs d'eau et d'électricité, et les entreprises privées.
-              </p>
-              <p className="text-lg text-muted-foreground leading-relaxed">
-                Nous ne sommes pas simplement un prestataire : nous sommes des partenaires de long terme qui comprennent les défis uniques de chaque projet et les enjeux stratégiques de nos clients.
-              </p>
+          <div className="mb-16">
+            <h2 className="font-heading text-4xl font-semibold text-foreground mb-8">
+              Notre histoire
+            </h2>
+            <div className="grid md:grid-cols-2 gap-12 items-center">
+              <div>
+                <p className="text-lg text-muted-foreground leading-relaxed mb-6">
+                  Fondée par Paul Jérouville et son frère José, l'entreprise s'est construite sur une exigence technique et un engagement constant sur le terrain. Cette entreprise familiale est aujourd'hui reprise par Natacha qui en assure la direction avec la volonté de moderniser, structurer et pérenniser son développement tout en conservant l'ADN initial.
+                </p>
+                <p className="text-lg text-muted-foreground leading-relaxed">
+                  Depuis plusieurs décennies, Jérouville SA construit les infrastructures essentielles de la Wallonie. De notre base à Libramont, nous avons étendu nos opérations sur tout le territoire régional, travaillant pour les plus grandes communes, Infrabel, les distributeurs d'eau et d'électricité, et les entreprises privées.
+                </p>
+                <p className="text-lg text-muted-foreground leading-relaxed mt-6">
+                  Nous ne sommes pas simplement un prestataire : nous sommes des partenaires de long terme qui comprennent les défis uniques de chaque projet et les enjeux stratégiques de nos clients.
+                </p>
+              </div>
+              <div className="rounded-3xl overflow-hidden">
+                <img 
+                  src="https://d2xsxph8kpxj0f.cloudfront.net/310519663339733908/HuEGitJ4GGMp6GSRXg5pf8/pj_b3c96f7f.jpg" 
+                  alt="Paul Jérouville, José Jérouville et Natacha Jérouville dans les locaux de l'entreprise"
+                  className="w-full h-full object-cover"
+                />
+              </div>
             </div>
+          </div>
+
+          {/* Valeurs */}
+          <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
             <div className="bg-muted rounded-3xl p-12">
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
@@ -54,6 +70,11 @@ export default function APropos() {
                   </div>
                 </div>
               </div>
+            </div>
+            <div>
+              <h2 className="font-heading text-4xl font-semibold text-foreground mb-6">
+                Nos valeurs
+              </h2>
             </div>
           </div>
 
