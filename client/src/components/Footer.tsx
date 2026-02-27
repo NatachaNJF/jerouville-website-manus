@@ -33,7 +33,6 @@ export default function Footer() {
               {[
                 { href: "/", label: "Accueil" },
                 { href: "/services", label: "Services" },
-                { href: "/realisations", label: "Réalisations" },
                 { href: "/performance-co2", label: "Performance CO2" },
                 { href: "/devis", label: "Devis" },
                 { href: "/contact", label: "Contact" },
