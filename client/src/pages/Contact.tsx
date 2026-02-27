@@ -18,7 +18,7 @@ export default function Contact() {
 
       <section className="py-16 md:py-20">
         <div className="container">
-          <div className="grid md:grid-cols-2 gap-12">
+          <div className="grid md:grid-cols-2 gap-12 2xl:gap-16">
             {/* Contact Info */}
             <div className="space-y-8">
               <div>

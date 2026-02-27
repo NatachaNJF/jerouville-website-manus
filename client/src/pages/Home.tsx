@@ -135,7 +135,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 2xl:grid-cols-4 gap-8 2xl:gap-12">
             {services.map((service, index) => (
               <Link key={index} href={service.href}>
                 <Card
@@ -173,7 +173,7 @@ export default function Home() {
       <section className="py-24 md:py-32 bg-accent/30">
         <div className="container">
           <div className="w-full">
-            <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="grid md:grid-cols-2 gap-12 2xl:gap-16 items-center">
               <div className="animate-in fade-in slide-in-from-left-4 duration-700">
                 <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary text-primary-foreground text-sm font-medium mb-6">
                   <Leaf size={16} />
@@ -212,7 +212,7 @@ export default function Home() {
               <h2 className="font-heading text-4xl md:text-5xl font-semibold text-foreground mb-6">
                 Un projet en tête ?
               </h2>
-              <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed">
+              <p className="text-lg text-muted-foreground max-w-2xl 2xl:max-w-4xl mx-auto mb-8 leading-relaxed">
                 Que vous ayez besoin d'une infrastructure publique, d'un aménagement privé ou d'une solution spécialisée, notre équipe expérimentée est à votre écoute. Nous étudions vos besoins spécifiques, évaluons les contraintes techniques et environnementales, puis vous proposons une solution adaptée à votre budget et vos délais. Contactez-nous dès aujourd'hui pour discuter de votre projet et découvrir comment Jérouville peut vous accompagner.
               </p>
               <Link href="/contact">

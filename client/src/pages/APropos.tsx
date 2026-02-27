@@ -85,7 +85,7 @@ export default function APropos() {
             <h2 className="font-heading text-3xl font-semibold text-foreground mb-8">
               Nos certifications
             </h2>
-            <div className="grid md:grid-cols-2 gap-8">
+            <div className="grid md:grid-cols-2 lg:grid-cols-2 2xl:grid-cols-2 gap-8 2xl:gap-12">
               <Card className="rounded-3xl">
                 <CardContent className="p-8">
                   <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
@@ -112,7 +112,7 @@ export default function APropos() {
           </div>
 
           {/* Engagement de la direction */}
-          <div className="bg-gradient-to-br from-primary/10 to-accent/20 rounded-3xl p-12 md:p-16">
+            <div className="bg-gradient-to-br from-primary/10 to-accent/20 rounded-3xl p-12 md:p-16 2xl:p-20">
             <h2 className="font-heading text-4xl font-semibold text-foreground mb-8">
               Engagement de la direction
             </h2>

@@ -22,7 +22,7 @@ export default function Emploi() {
 
       <section className="py-16 md:py-20">
         <div className="container">
-          <div className="grid md:grid-cols-3 gap-8 mb-12">
+          <div className="grid md:grid-cols-3 gap-8 2xl:gap-12 mb-12">
             {[
               {
                 icon: Briefcase,
