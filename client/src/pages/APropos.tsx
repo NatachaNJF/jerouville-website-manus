@@ -45,9 +45,12 @@ export default function APropos() {
           </div>
 
           {/* Valeurs */}
-          <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
-            <div className="bg-muted rounded-3xl p-12">
-              <div className="space-y-6">
+          <div className="mb-16">
+            <h2 className="font-heading text-4xl font-semibold text-foreground mb-8">
+              Nos valeurs
+            </h2>
+            <div className="grid md:grid-cols-3 gap-8">
+              <div className="bg-muted rounded-3xl p-8">
                 <div className="flex items-start gap-4">
                   <Zap size={32} className="text-primary flex-shrink-0 mt-1" />
                   <div>
@@ -55,6 +58,8 @@ export default function APropos() {
                     <p className="text-muted-foreground">Nous adoptons les meilleures techniques et équipements pour améliorer nos performances et réduire les délais.</p>
                   </div>
                 </div>
+              </div>
+              <div className="bg-muted rounded-3xl p-8">
                 <div className="flex items-start gap-4">
                   <Users size={32} className="text-primary flex-shrink-0 mt-1" />
                   <div>
@@ -62,6 +67,8 @@ export default function APropos() {
                     <p className="text-muted-foreground">Des professionnels passionnés, formés continuellement aux normes les plus exigeantes et aux standards de sécurité.</p>
                   </div>
                 </div>
+              </div>
+              <div className="bg-muted rounded-3xl p-8">
                 <div className="flex items-start gap-4">
                   <CheckCircle size={32} className="text-primary flex-shrink-0 mt-1" />
                   <div>
@@ -70,11 +77,6 @@ export default function APropos() {
                   </div>
                 </div>
               </div>
-            </div>
-            <div>
-              <h2 className="font-heading text-4xl font-semibold text-foreground mb-6">
-                Nos valeurs
-              </h2>
             </div>
           </div>
 
