@@ -140,7 +140,7 @@ export default function PerformanceCO2() {
                 </div>
 
                 <p className="font-semibold text-primary text-lg">
-                  Notre objectif est de réduire l’impact carbone de nos principales activités à l’horizon 2031, par rapport à l’année de référence 2023. Nos objectifs et nos résultats sont suivis séparément par scope et, lorsque cela est pertinent, par activité principale, afin de tenir compte des différences entre les travaux de voirie et les travaux ferroviaires. Le scope 3 est pleinement intégré à cette démarche.
+                  Notre objectif est de réduire l’impact carbone de nos principales activités à l’horizon 2035, par rapport à l’année de référence 2025. Nos objectifs et nos résultats sont suivis séparément par scope et, lorsque cela est pertinent, par activité principale, afin de tenir compte des différences entre les travaux de voirie et les travaux ferroviaires. Le scope 3 est pleinement intégré à cette démarche.
                 </p>
               </div>
             </CardContent>
@@ -159,113 +159,70 @@ export default function PerformanceCO2() {
                 L’année 2023 constitue l’année de référence de Jérouville. Notre bilan carbone couvre les scopes 1, 2 et 3 conformément au Greenhouse Gas Protocol. Les résultats 2025 permettent de mesurer les premières évolutions depuis cette année de référence.
               </p>
 
-              <section aria-labelledby="evolution-2023-2025" className="mb-10">
-                <h3 id="evolution-2023-2025" className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-5">
-                  Évolution entre 2023 et 2025
-                </h3>
+              <section aria-label="Tableau de suivi des émissions de CO₂">
                 <p className="sm:hidden text-sm text-muted-foreground mb-3">Faites défiler le tableau horizontalement pour consulter toutes les colonnes.</p>
                 <div className="overflow-x-auto pb-2 rounded-2xl border border-primary/15">
-                  <table className="w-full min-w-[760px] text-base border-collapse">
+                  <table className="w-full min-w-[1050px] text-base border-collapse">
                     <thead>
                       <tr className="border-b-2 border-primary/20 bg-primary/5">
                         <th scope="col" className="text-left py-4 px-4 font-semibold text-foreground">Indicateur</th>
-                        <th scope="col" className="text-left py-4 px-4 font-semibold text-foreground">Référence 2023</th>
-                        <th scope="col" className="text-left py-4 px-4 font-semibold text-foreground">Situation 2025</th>
-                        <th scope="col" className="text-left py-4 px-4 font-semibold text-foreground">Évolution</th>
+                        <th scope="col" className="text-left py-4 px-4 font-semibold text-foreground">Quantité</th>
+                        <th scope="col" className="text-left py-4 px-4 font-semibold text-foreground">Situation 2023</th>
+                        <th scope="col" className="text-left py-4 px-4 font-semibold text-foreground">Référence 2025</th>
+                        <th scope="col" className="text-left py-4 px-4 font-semibold text-foreground">Jalon 2028</th>
+                        <th scope="col" className="text-left py-4 px-4 font-semibold text-foreground">Objectif 2035</th>
+                        <th scope="col" className="text-left py-4 px-4 font-semibold text-foreground">Évolution<br />2028 / 2035</th>
                       </tr>
                     </thead>
                     <tbody>
-                      <tr className="border-b border-primary/10 hover:bg-primary/5">
-                        <th scope="row" className="text-left py-4 px-4 text-foreground font-medium">Scope 1</th>
-                        <td className="py-4 px-4 text-foreground whitespace-nowrap">3 771 tCO₂e</td>
-                        <td className="py-4 px-4 text-foreground whitespace-nowrap">3 114 tCO₂e</td>
-                        <td className="py-4 px-4 text-primary font-semibold whitespace-nowrap">−17,4 %</td>
-                      </tr>
-                      <tr className="border-b border-primary/10 hover:bg-primary/5">
-                        <th scope="row" className="text-left py-4 px-4 text-foreground font-medium">Scope 2</th>
-                        <td className="py-4 px-4 text-foreground whitespace-nowrap">28 tCO₂e</td>
-                        <td className="py-4 px-4 text-foreground whitespace-nowrap">41 tCO₂e</td>
-                        <td className="py-4 px-4 text-foreground whitespace-nowrap">+46,4 %</td>
-                      </tr>
-                      <tr className="border-b border-primary/10 hover:bg-primary/5">
-                        <th scope="row" className="text-left py-4 px-4 text-foreground font-medium">Scope 3</th>
-                        <td className="py-4 px-4 text-foreground whitespace-nowrap">5 410 tCO₂e</td>
-                        <td className="py-4 px-4 text-foreground whitespace-nowrap">7 876 tCO₂e</td>
-                        <td className="py-4 px-4 text-foreground whitespace-nowrap">+45,6 %</td>
-                      </tr>
                       <tr className="border-b border-primary/10 hover:bg-primary/5">
                         <th scope="row" className="text-left py-4 px-4 text-foreground font-medium">Émissions totales</th>
-                        <td className="py-4 px-4 text-foreground whitespace-nowrap">9 209 tCO₂e</td>
-                        <td className="py-4 px-4 text-foreground whitespace-nowrap">11 031 tCO₂e</td>
-                        <td className="py-4 px-4 text-foreground whitespace-nowrap">+19,8 %</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">tCO₂e</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">9 209</td>
+                        <td className="py-4 px-4 text-foreground font-semibold whitespace-nowrap">11 024</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">≤ 10 904</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">≤ 10 693</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">-1,1 % / -3,0 %</td>
                       </tr>
-                      <tr className="bg-primary/10">
-                        <th scope="row" className="text-left py-4 px-4 text-foreground font-semibold">Intensité carbone</th>
-                        <td className="py-4 px-4 text-foreground whitespace-nowrap">0,324 tCO₂e/k€</td>
-                        <td className="py-4 px-4 text-foreground whitespace-nowrap">0,283 tCO₂e/k€</td>
-                        <td className="py-4 px-4 text-primary font-semibold whitespace-nowrap">−12,7 %</td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </div>
-              </section>
-
-              <aside className="rounded-2xl bg-primary/10 border border-primary/15 p-6 md:p-8 text-lg text-foreground leading-relaxed space-y-5 mb-12">
-                <p>
-                  Entre 2023 et 2025, les émissions totales ont augmenté de 19,8 %, tandis que l’intensité carbone rapportée au chiffre d’affaires a diminué de 12,7 %. Ces deux évolutions doivent être interprétées en tenant compte de l’augmentation du volume d’activité et de la répartition entre les différents métiers de Jérouville.
-                </p>
-                <p>
-                  Dans les travaux ferroviaires, Jérouville fournit généralement peu de matériaux. Dans les travaux de voirie, l’entreprise fournit davantage de matériaux, dont les émissions sont comptabilisées dans le scope 3. Une augmentation de la part des travaux de voirie peut donc faire augmenter le scope 3 et les émissions totales, sans nécessairement traduire une dégradation de la performance opérationnelle.
-                </p>
-                <p>
-                  Pour cette raison, Jérouville suit également ses émissions séparément par scope et par activité principale.
-                </p>
-              </aside>
-
-              <section aria-labelledby="objectifs-moyen-terme">
-                <h3 id="objectifs-moyen-terme" className="font-heading text-2xl md:text-3xl font-semibold text-foreground mb-5">
-                  Nos objectifs à moyen terme
-                </h3>
-                <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                  Le plan de transition climatique fixe des objectifs distincts par scope afin de permettre un suivi adapté aux réalités de nos activités. Le scope 2 peut augmenter de manière contrôlée en raison de l’électrification progressive des véhicules, engins et équipements.
-                </p>
-                <p className="sm:hidden text-sm text-muted-foreground mb-3">Faites défiler le tableau horizontalement pour consulter toutes les colonnes.</p>
-                <div className="overflow-x-auto pb-2 rounded-2xl border border-primary/15">
-                  <table className="w-full min-w-[720px] text-base border-collapse">
-                    <thead>
-                      <tr className="border-b-2 border-primary/20 bg-primary/5">
-                        <th scope="col" className="text-left py-4 px-4 font-semibold text-foreground">Indicateur</th>
-                        <th scope="col" className="text-left py-4 px-4 font-semibold text-foreground">Jalon 2028</th>
-                        <th scope="col" className="text-left py-4 px-4 font-semibold text-foreground">Objectif 2031</th>
-                      </tr>
-                    </thead>
-                    <tbody>
                       <tr className="border-b border-primary/10 hover:bg-primary/5">
                         <th scope="row" className="text-left py-4 px-4 text-foreground font-medium">Scope 1</th>
-                        <td className="py-4 px-4 text-foreground whitespace-nowrap">≤ 3 080 tCO₂e</td>
-                        <td className="py-4 px-4 text-foreground whitespace-nowrap">≤ 3 045 tCO₂e</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">tCO₂e</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">3 771</td>
+                        <td className="py-4 px-4 text-foreground font-semibold whitespace-nowrap">3 114</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">≤ 2 958</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">≤ 2 803</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">-5 % / -10 %</td>
                       </tr>
                       <tr className="border-b border-primary/10 hover:bg-primary/5">
                         <th scope="row" className="text-left py-4 px-4 text-foreground font-medium">Scope 2</th>
-                        <td className="py-4 px-4 text-foreground whitespace-nowrap">≤ 65 tCO₂e</td>
-                        <td className="py-4 px-4 text-foreground whitespace-nowrap">≤ 100 tCO₂e</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">tCO₂e</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">28</td>
+                        <td className="py-4 px-4 text-foreground font-semibold whitespace-nowrap">34</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">≤ 70</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">≤ 100</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">Plafond</td>
                       </tr>
                       <tr className="border-b border-primary/10 hover:bg-primary/5">
                         <th scope="row" className="text-left py-4 px-4 text-foreground font-medium">Scope 3</th>
-                        <td className="py-4 px-4 text-foreground">≤ 7 482 tCO₂e, soit −5 % par rapport à 2025</td>
-                        <td className="py-4 px-4 text-foreground">≤ 7 088 tCO₂e, soit −10 % par rapport à 2025</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">tCO₂e</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">5 410</td>
+                        <td className="py-4 px-4 text-foreground font-semibold whitespace-nowrap">7 876</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">≤ 7 876</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">≤ 7 790</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">0 % / -1,1 %</td>
                       </tr>
                       <tr className="bg-primary/10">
                         <th scope="row" className="text-left py-4 px-4 text-foreground font-semibold">Intensité carbone</th>
-                        <td className="py-4 px-4 text-foreground">Maintien à ≤ 0,290 tCO₂e/k€</td>
-                        <td className="py-4 px-4 text-foreground">Maintien à ≤ 0,290 tCO₂e/k€</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">tCO₂e/k€</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">0,324</td>
+                        <td className="py-4 px-4 text-foreground font-semibold whitespace-nowrap">0,283</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">≤ 0,255</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">≤ 0,226</td>
+                        <td className="py-4 px-4 text-foreground whitespace-nowrap">-10 % / -20 %</td>
                       </tr>
                     </tbody>
                   </table>
                 </div>
-                <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-                  Le niveau d’intensité carbone mesuré en 2025 est déjà inférieur au seuil fixé pour 2031. Cette évolution doit toutefois être confirmée dans la durée et interprétée en fonction du volume et de la répartition des activités.
-                </p>
               </section>
             </CardContent>
           </Card>

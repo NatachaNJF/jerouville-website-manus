@@ -32,8 +32,32 @@
 - [x] Définir les métadonnées SEO uniquement pour la page Performance CO₂.
 - [x] Vérifier l’absence des valeurs, dates et formulations signalées dans les consignes.
 - [x] Construire le projet et vérifier l’affichage sur ordinateur et smartphone.
-- [ ] Présenter la version mise à jour à l’utilisateur.
+- [x] Présenter la version mise à jour à l’utilisateur.
 
 ## Vérification visuelle
 
 Les deux tableaux apparaissent intégralement sur ordinateur. Sur smartphone, une indication de défilement horizontal accompagne chaque tableau et aucun texte n’est tronqué dans les cellules visibles.
+
+## Vérification des modifications manuelles
+
+- [x] Vérifier si une modification faite avec l’éditeur est présente dans le projet ou une version associée : aucune modification des tableaux n’est présente dans la version enregistrée ; seul le suivi interne a été modifié pour cette vérification.
+- [ ] Identifier les corrections à apporter aux deux tableaux.
+- [ ] Modifier uniquement les deux tableaux après confirmation des corrections.
+- [ ] Vérifier et enregistrer une version des tableaux corrigés.
+
+## Modification visuelle à enregistrer
+
+- [ ] Vérifier l’objectif modifié à l’horizon 2035 et à l’année de référence 2025.
+- [ ] Contrôler que la modification est limitée au paragraphe demandé.
+- [ ] Construire le projet et créer une version enregistrée de cette modification.
+
+## Tableau unique transmis
+
+- [x] Remplacer les deux tableaux par le tableau unique à sept colonnes fourni par l’utilisateur.
+- [x] Reprendre sans interprétation les valeurs 2023, référence 2025, jalon 2028 et objectif 2035.
+- [x] Préserver la lisibilité du tableau sur ordinateur et smartphone.
+- [x] Vérifier, enregistrer et présenter la version contenant ce tableau.
+
+### Résultat de vérification
+
+Le tableau unique est complet sur ordinateur. Sur smartphone, le texte d’aide et le conteneur à défilement horizontal permettent d’accéder aux sept colonnes sans couper les données.
