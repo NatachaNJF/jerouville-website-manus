@@ -61,3 +61,9 @@ Les deux tableaux apparaissent intégralement sur ordinateur. Sur smartphone, un
 ### Résultat de vérification
 
 Le tableau unique est complet sur ordinateur. Sur smartphone, le texte d’aide et le conteneur à défilement horizontal permettent d’accéder aux sept colonnes sans couper les données.
+
+## Année de référence 2025
+
+- [x] Vérifier l’introduction modifiée du bilan carbone.
+- [x] Vérifier que seule la phrase demandée a été modifiée.
+- [x] Construire et enregistrer une version incluant cette modification.

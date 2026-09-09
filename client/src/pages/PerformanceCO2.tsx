@@ -156,7 +156,7 @@ export default function PerformanceCO2() {
               </div>
 
               <p className="text-lg text-muted-foreground leading-relaxed mb-8">
-                L’année 2023 constitue l’année de référence de Jérouville. Notre bilan carbone couvre les scopes 1, 2 et 3 conformément au Greenhouse Gas Protocol. Les résultats 2025 permettent de mesurer les premières évolutions depuis cette année de référence.
+                L’année 2025 constitue l’année de référence de Jérouville. Notre bilan carbone couvre les scopes 1, 2 et 3 conformément au Greenhouse Gas Protocol.
               </p>
 
               <section aria-label="Tableau de suivi des émissions de CO₂">
