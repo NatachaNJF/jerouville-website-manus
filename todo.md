@@ -17,3 +17,23 @@
 | Scope 2 | 28 tCO₂e | 41 tCO₂e | ≤ 65 tCO₂e | ≤ 100 tCO₂e | Augmentation contrôlée et limitée à l’électrification du parc d’engins et véhicules et des outils |
 | Scope 3 | 5 410 tCO₂e | 7 876 tCO₂e | ≤ 7 482 tCO₂e (-5 % vs 2025) | ≤ 7 088 tCO₂e (-5 % vs 2025) | -5 % / -10 % |
 | Intensité carbone | 0,324 tCO₂e/k€ | 0,283 tCO₂e/k€ | ≤ 0,290 tCO₂e/k€ | ≤ 0,290 tCO₂e/k€ | Objectif déjà atteint |
+
+## Consignes du document transmis
+
+- [x] Lire le document et identifier les modifications à appliquer.
+- [x] Mettre à jour le titre et le sous-titre de la page avec la terminologie « CO₂ ».
+- [x] Réécrire le bloc de certification avec la date d’audit de septembre 2026.
+- [x] Mettre à jour le paragraphe d’objectif vert sans modifier les quatre axes d’action.
+- [x] Remplacer le tableau actuel par le tableau d’évolution 2023–2025 et son encadré explicatif.
+- [x] Ajouter le tableau distinct des objectifs à moyen terme et sa note.
+- [x] Réviser le titre, l’introduction et les formulations du plan de transition climatique.
+- [x] Supprimer les blocs redondants d’actions et d’engagements en conservant le contact.
+- [x] Ajouter la section d’informations officielles de certification sans créer de faux lien.
+- [x] Définir les métadonnées SEO uniquement pour la page Performance CO₂.
+- [x] Vérifier l’absence des valeurs, dates et formulations signalées dans les consignes.
+- [x] Construire le projet et vérifier l’affichage sur ordinateur et smartphone.
+- [ ] Présenter la version mise à jour à l’utilisateur.
+
+## Vérification visuelle
+
+Les deux tableaux apparaissent intégralement sur ordinateur. Sur smartphone, une indication de défilement horizontal accompagne chaque tableau et aucun texte n’est tronqué dans les cellules visibles.
