@@ -132,39 +132,57 @@ export default function PerformanceCO2() {
               </p>
 
               <div className="overflow-x-auto mb-8">
-                <table className="w-full text-lg">
+                <table className="w-full min-w-[1100px] text-base border-collapse">
                   <thead>
-                    <tr className="border-b-2 border-primary/20">
-                      <th className="text-left py-4 px-4 font-semibold text-foreground">Scope</th>
-                      <th className="text-left py-4 px-4 font-semibold text-foreground">Description</th>
-                      <th className="text-right py-4 px-4 font-semibold text-foreground">Émissions (tCO2e)</th>
-                      <th className="text-right py-4 px-4 font-semibold text-foreground">Pourcentage</th>
+                    <tr className="border-b-2 border-primary/20 bg-primary/5">
+                      <th className="text-left py-4 px-4 font-semibold text-foreground">Indicateur</th>
+                      <th className="text-left py-4 px-4 font-semibold text-foreground">Référence 2023</th>
+                      <th className="text-left py-4 px-4 font-semibold text-foreground">Situation 2025</th>
+                      <th className="text-left py-4 px-4 font-semibold text-foreground">Jalon 2028</th>
+                      <th className="text-left py-4 px-4 font-semibold text-foreground">Objectif 2031</th>
+                      <th className="text-left py-4 px-4 font-semibold text-foreground">Effort restant depuis 2025</th>
                     </tr>
                   </thead>
                   <tbody>
                     <tr className="border-b border-primary/10 hover:bg-primary/5">
+                      <td className="py-4 px-4 text-foreground font-medium">Émissions totales</td>
+                      <td className="py-4 px-4 text-foreground">9 209 tCO₂e</td>
+                      <td className="py-4 px-4 text-foreground">11 024 tCO₂e</td>
+                      <td className="py-4 px-4 text-foreground">≤ 8 749 tCO₂e<br />(-5 % vs 2023)</td>
+                      <td className="py-4 px-4 text-foreground">≤ 8 288 tCO₂e<br />(-10 % vs 2023)</td>
+                      <td className="py-4 px-4 text-foreground">-20,6 % / 24,8 %</td>
+                    </tr>
+                    <tr className="border-b border-primary/10 hover:bg-primary/5">
                       <td className="py-4 px-4 text-foreground font-medium">Scope 1</td>
-                      <td className="py-4 px-4 text-muted-foreground">Émissions directes : consommation de carburant de nos engins de chantier, de notre flotte de véhicules et consommation de gaz de nos bâtiments.</td>
-                      <td className="py-4 px-4 text-right text-foreground font-medium">3 097</td>
-                      <td className="py-4 px-4 text-right text-foreground font-medium">35,7%</td>
+                      <td className="py-4 px-4 text-foreground">3 771 tCO₂e</td>
+                      <td className="py-4 px-4 text-foreground">3 114 tCO₂e</td>
+                      <td className="py-4 px-4 text-foreground">≤ 3 080 tCO₂e</td>
+                      <td className="py-4 px-4 text-foreground">≤ 3 045 tCO₂e</td>
+                      <td className="py-4 px-4 text-foreground">-1,1 % / -2,2 %</td>
                     </tr>
                     <tr className="border-b border-primary/10 hover:bg-primary/5">
                       <td className="py-4 px-4 text-foreground font-medium">Scope 2</td>
-                      <td className="py-4 px-4 text-muted-foreground">Émissions indirectes : consommation d'électricité de nos bureaux et ateliers.</td>
-                      <td className="py-4 px-4 text-right text-foreground font-medium">24</td>
-                      <td className="py-4 px-4 text-right text-foreground font-medium">0,3%</td>
+                      <td className="py-4 px-4 text-foreground">28 tCO₂e</td>
+                      <td className="py-4 px-4 text-foreground">41 tCO₂e</td>
+                      <td className="py-4 px-4 text-foreground">≤ 65 tCO₂e</td>
+                      <td className="py-4 px-4 text-foreground">≤ 100 tCO₂e</td>
+                      <td className="py-4 px-4 text-foreground">Augmentation contrôlée et limitée à l’électrification du parc d’engins et véhicules et des outils</td>
                     </tr>
                     <tr className="border-b border-primary/10 hover:bg-primary/5">
                       <td className="py-4 px-4 text-foreground font-medium">Scope 3</td>
-                      <td className="py-4 px-4 text-muted-foreground">Autres émissions indirectes : achats de matériaux, transport, déplacements des employés, etc.</td>
-                      <td className="py-4 px-4 text-right text-foreground font-medium">5 548</td>
-                      <td className="py-4 px-4 text-right text-foreground font-medium">64,0%</td>
+                      <td className="py-4 px-4 text-foreground">5 410 tCO₂e</td>
+                      <td className="py-4 px-4 text-foreground">7 876 tCO₂e</td>
+                      <td className="py-4 px-4 text-foreground">≤ 7 482 tCO₂e<br />(-5 % vs 2025)</td>
+                      <td className="py-4 px-4 text-foreground">≤ 7 088 tCO₂e<br />(-5 % vs 2025)</td>
+                      <td className="py-4 px-4 text-foreground">-5 % / -10 %</td>
                     </tr>
                     <tr className="bg-primary/10">
-                      <td className="py-4 px-4 text-foreground font-semibold">Total</td>
-                      <td className="py-4 px-4"></td>
-                      <td className="py-4 px-4 text-right text-foreground font-semibold">8 669</td>
-                      <td className="py-4 px-4 text-right text-foreground font-semibold">100%</td>
+                      <td className="py-4 px-4 text-foreground font-semibold">Intensité carbone</td>
+                      <td className="py-4 px-4 text-foreground">0,324 tCO₂e/k€</td>
+                      <td className="py-4 px-4 text-foreground">0,283 tCO₂e/k€</td>
+                      <td className="py-4 px-4 text-foreground">≤ 0,290 tCO₂e/k€</td>
+                      <td className="py-4 px-4 text-foreground">≤ 0,290 tCO₂e/k€</td>
+                      <td className="py-4 px-4 text-foreground">Objectif déjà atteint</td>
                     </tr>
                   </tbody>
                 </table>
