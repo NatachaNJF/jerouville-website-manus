@@ -45,7 +45,7 @@ export default function PerformanceCO2() {
               Notre démarche Échelle de Performance CO₂
             </h1>
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-full">
-              Jérouville SA met en œuvre une démarche structurée de mesure et de réduction de son empreinte carbone. Notre certification à l’échelon 2 est en cours.
+              Jérouville SA met en œuvre une démarche structurée de mesure et de réduction de son empreinte carbone. Nous avons obtenu la certification à l’échelon 2.
             </p>
           </div>
         </div>
@@ -85,17 +85,33 @@ export default function PerformanceCO2() {
 
           <Card className="rounded-3xl bg-gradient-to-br from-primary/10 to-accent/20 border-primary/20 mb-16">
             <CardContent className="p-8 md:p-12 lg:p-16">
-              <h2 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-8">
-                En cours d’obtention
-              </h2>
               <div className="space-y-6 text-lg text-foreground leading-relaxed">
                 <p>
-                  Jérouville SA prépare sa certification à l’échelon 2 de l’Échelle de Performance CO₂, selon le Manuel 4.0. L’audit de certification est prévu durant la semaine du 14 septembre 2026.
+                  Jérouville SA est certifiée à l’échelon 2 de l’Échelle de Performance CO₂, selon le Manuel 4.0 (certificat n° 107-CO2-0251/9102-01, délivré le 5 novembre 2026 par COPRO asbl, valable jusqu’au 5 novembre 2029).
                 </p>
                 <p>
                   Cette démarche couvre nos émissions directes et indirectes — scopes 1, 2 et 3 — ainsi que notre capacité à réduire notre empreinte carbone et à collaborer avec les acteurs de notre chaîne de valeur.
                 </p>
               </div>
+            </CardContent>
+          </Card>
+
+          <Card className="rounded-3xl mb-16">
+            <CardContent className="p-8 md:p-12 lg:p-16 text-center">
+              <h2 className="font-heading text-3xl md:text-4xl font-semibold text-foreground mb-8">
+                Notre certificat
+              </h2>
+              <a href="/certificat-co2-echelon-2.pdf" target="_blank" rel="noopener noreferrer" className="block max-w-xl mx-auto mb-8">
+                <img
+                  src="/certificat-co2-page-1.jpg"
+                  alt="Certificat sur l’Échelle de Performance CO₂ échelon 2 n° 107-CO2-0251/9102-01"
+                  loading="lazy"
+                  className="w-full rounded-2xl border border-primary/20 shadow-md"
+                />
+              </a>
+              <Button asChild className="rounded-xl">
+                <a href="/certificat-co2-echelon-2.pdf" target="_blank" rel="noopener noreferrer">Consulter le certificat (PDF)</a>
+              </Button>
             </CardContent>
           </Card>
 
@@ -283,7 +299,7 @@ export default function PerformanceCO2() {
           <section className="rounded-3xl bg-primary/5 border border-primary/15 p-8 md:p-12 mb-16">
             <h2 className="font-heading text-3xl font-semibold text-foreground mb-5">Certification et informations officielles</h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Le certificat et le lien vers la page officielle de Jérouville sur le site de l’Échelle de Performance CO₂ seront publiés ici dès qu’ils seront disponibles.
+              Le lien vers la page officielle de Jérouville sur le site de l’Échelle de Performance CO₂ sera publié ici dès qu’il sera disponible.
             </p>
             {(certificateUrl || officialPerformanceScaleUrl) && (
               <div className="flex flex-wrap gap-4 mt-8">
