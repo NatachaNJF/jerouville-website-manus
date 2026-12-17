@@ -183,7 +183,7 @@ export default function Home() {
                   Notre engagement pour l'environnement
                 </h2>
                 <p className="text-lg text-muted-foreground leading-relaxed mb-8">
-                  Nous sommes en cours d'obtention de notre échelle de performance CO2, témoignant de notre engagement concret pour réduire notre empreinte environnementale et contribuer à un avenir durable.
+                  Nous avons obtenu l'échelon 2 de l'Échelle de Performance CO2, témoignant de notre engagement concret pour réduire notre empreinte environnementale et contribuer à un avenir durable.
                 </p>
                 <Link href="/performance-co2">
                   <Button size="lg" className="rounded-xl group">
